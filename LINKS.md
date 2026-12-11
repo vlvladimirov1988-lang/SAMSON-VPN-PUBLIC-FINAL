@@ -6,15 +6,21 @@
 
 ## GLOBAL
 - Назначение: Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена
-- Конфигураций: 600
+- Конфигураций: 605
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
 ## EXCLUSIVE
-- Назначение: Только уникальные узлы со свежим статусом WORKING после проверки передачи трафика; все подтверждённые профили, по измеренной задержке и разбросу
-- Конфигураций: 338
+- Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
+- Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt
 - QR: QR/SAMSON_EXCLUSIVE.png
+
+## AI_READY
+- Назначение: Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
+- Конфигураций: 0
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
+- QR: QR/SAMSON_AI_READY.png
 
 ## CANDIDATES
 - Назначение: Все уникальные конфигурации с sing-box PASS или Xray-core PASS для XHTTP; подключение не гарантируется
@@ -35,26 +41,26 @@
 - QR: QR/SAMSON_ANDROID.png
 
 ## GPT
-- Назначение: Полный кандидатный пул для проверки ChatGPT; доступ к сервису отдельно не проверен
-- Конфигураций: 215
+- Назначение: Узлы с успешной HTTP-проверкой ChatGPT
+- Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt
 - QR: QR/SAMSON_GPT.png
 
 ## GEMINI
-- Назначение: Полный кандидатный пул для проверки Gemini; доступ к сервису отдельно не проверен
-- Конфигураций: 215
+- Назначение: Узлы с успешной HTTP-проверкой Gemini
+- Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt
 - QR: QR/SAMSON_GEMINI.png
 
 ## YOUTUBE
-- Назначение: Полный кандидатный пул для проверки YouTube; доступ к сервису отдельно не проверен
-- Конфигураций: 215
+- Назначение: Узлы с успешной HTTP-проверкой YouTube
+- Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt
 - QR: QR/SAMSON_YOUTUBE.png
 
 ## TELEGRAM
-- Назначение: Полный кандидатный пул для проверки Telegram; доступ к сервису отдельно не проверен
-- Конфигураций: 215
+- Назначение: Узлы с успешной HTTP-проверкой Telegram
+- Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt
 - QR: QR/SAMSON_TELEGRAM.png
 
