@@ -22,6 +22,12 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
 
+## FAMILY
+- Назначение: Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами
+- Конфигураций: 161
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
+- QR: QR/SAMSON_FAMILY.png
+
 ## CANDIDATES
 - Назначение: Все уникальные конфигурации с sing-box PASS или Xray-core PASS для XHTTP; подключение не гарантируется
 - Конфигураций: 215

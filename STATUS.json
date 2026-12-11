@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T17:00:42.842242+00:00",
+  "built_utc": "2026-12-11T17:01:23.354920+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -18,7 +18,8 @@
     "YT": 234,
     "TG": 0,
     "AI_READY": 166,
-    "EXCLUSIVE": 0
+    "EXCLUSIVE": 0,
+    "FAMILY": 161
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
@@ -135,6 +136,13 @@
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
       "status": "READY",
       "description": "Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
+    },
+    "FAMILY": {
+      "file": "SAMSON_FAMILY.txt",
+      "count": 161,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
+      "status": "READY",
+      "description": "Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами"
     },
     "CANDIDATES": {
       "file": "SAMSON_CANDIDATES.txt",
