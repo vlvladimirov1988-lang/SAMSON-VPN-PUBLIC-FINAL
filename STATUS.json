@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T19:34:01.711162+00:00",
+  "built_utc": "2026-12-11T19:35:35.947086+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -144,6 +144,13 @@
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt",
       "status": "READY",
       "description": "Резервная копия основной OneOk-подписки; тот же проверенный набор WORKING-профилей"
+    },
+    "WORKING_ALL": {
+      "file": "SAMSON_WORKING_ALL.txt",
+      "count": 260,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_WORKING_ALL.txt",
+      "status": "READY",
+      "description": "Полный список актуальных уникальных WORKING-подключений поддерживаемых OneOk протоколов"
     },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",

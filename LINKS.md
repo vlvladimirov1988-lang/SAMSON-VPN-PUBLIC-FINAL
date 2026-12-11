@@ -22,6 +22,12 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt
 - QR: QR/SAMSON_ONEOK_BACKUP.png
 
+## 🇷🇺 🌐 SAMSON | WORKING_ALL
+- Назначение: Полный список актуальных уникальных WORKING-подключений поддерживаемых OneOk протоколов
+- Конфигураций: 260
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_WORKING_ALL.txt
+- QR: QR/SAMSON_WORKING_ALL.png
+
 ## 🇷🇺 💎 SAMSON | EXCLUSIVE
 - Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
 - Конфигураций: 152
