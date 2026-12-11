@@ -90,19 +90,19 @@
 
 ## SAMSON | VLESS
 - Назначение: Только VLESS URI; поддержка зависит от клиента и параметров транспорта
-- Конфигураций: 201
+- Конфигураций: 402
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VLESS.txt
 - QR: QR/SAMSON_VLESS.png
 
 ## SAMSON | VMESS
 - Назначение: Только VMess URI; поддержка зависит от клиента и параметров транспорта
-- Конфигураций: 0
+- Конфигураций: 155
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VMESS.txt
 - QR: QR/SAMSON_VMESS.png
 
 ## SAMSON | TROJAN
 - Назначение: Только Trojan URI; поддержка зависит от клиента и параметров транспорта
-- Конфигураций: 4
+- Конфигураций: 5
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TROJAN.txt
 - QR: QR/SAMSON_TROJAN.png
 
@@ -114,7 +114,7 @@
 
 ## SAMSON | HYSTERIA2
 - Назначение: Только Hysteria2 URI; требуется клиент с поддержкой Hysteria2
-- Конфигураций: 10
+- Конфигураций: 36
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_HYSTERIA2.txt
 - QR: QR/SAMSON_HYSTERIA2.png
 
