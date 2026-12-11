@@ -6,25 +6,25 @@
 
 ## 🇷🇺 🌐 SAMSON | GLOBAL
 - Назначение: Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена
-- Конфигураций: 605
+- Конфигураций: 598
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
 ## 🇷🇺 💎 SAMSON | EXCLUSIVE
 - Назначение: Только WORKING-узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
-- Конфигураций: 160
+- Конфигураций: 159
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt
 - QR: QR/SAMSON_EXCLUSIVE.png
 
 ## 🇷🇺 🧠 SAMSON | AI_READY
 - Назначение: WORKING-узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
-- Конфигураций: 166
+- Конфигураций: 165
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
 
 ## 🇷🇺 👨‍👩‍👦 SAMSON | FAMILY
 - Назначение: Семейная подборка: только WORKING-узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram
-- Конфигураций: 212
+- Конфигураций: 211
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 

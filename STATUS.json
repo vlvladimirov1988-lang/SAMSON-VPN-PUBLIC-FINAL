@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T20:24:28.330848+00:00",
+  "built_utc": "2026-12-11T20:29:01.453547+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -18,9 +18,9 @@
     "GEM": 179,
     "YT": 217,
     "TG": 221,
-    "EXCLUSIVE": 160,
-    "AI_READY": 166,
-    "FAMILY": 212
+    "EXCLUSIVE": 159,
+    "AI_READY": 165,
+    "FAMILY": 211
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
@@ -119,28 +119,28 @@
   "subscriptions": {
     "GLOBAL": {
       "file": "SAMSON_GLOBAL.txt",
-      "count": 605,
+      "count": 598,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt",
       "status": "READY",
       "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
     },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",
-      "count": 160,
+      "count": 159,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt",
       "status": "READY",
       "description": "Только WORKING-узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей"
     },
     "AI_READY": {
       "file": "SAMSON_AI_READY.txt",
-      "count": 166,
+      "count": 165,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
       "status": "READY",
       "description": "WORKING-узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
     },
     "FAMILY": {
       "file": "SAMSON_FAMILY.txt",
-      "count": 212,
+      "count": 211,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
       "status": "READY",
       "description": "Семейная подборка: только WORKING-узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram"
@@ -298,12 +298,12 @@
   },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscriptions are served from the public GitHub Raw repository. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
-  "exclusive_count": 160,
+  "exclusive_count": 159,
   "personal_generation": {
     "status": "READY",
     "personal_count": 20,
     "backup_count": 20,
     "public_publication": false
   },
-  "family_count": 212
+  "family_count": 211
 }
