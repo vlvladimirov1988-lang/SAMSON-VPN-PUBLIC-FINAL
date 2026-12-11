@@ -30,19 +30,19 @@
 
 ## SAMSON | EXCLUSIVE
 - Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
-- Конфигураций: 155
+- Конфигураций: 163
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt
 - QR: QR/SAMSON_EXCLUSIVE.png
 
 ## SAMSON | AI_READY
 - Назначение: Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
-- Конфигураций: 163
+- Конфигураций: 174
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
 
 ## SAMSON | FAMILY
-- Назначение: Единая семейная подписка: все доступные категории репозитория; только текущие WORKING-подключения поддерживаемых OneOk протоколов; все категории отражены в имени каждого профиля, подключения без дублей и чередуются
-- Конфигураций: 260
+- Назначение: Единая семейная подписка: текущие WORKING-подключения поддерживаемых OneOk протоколов; короткие имена FAMILY, категории и чередование сохранены в STATUS.json
+- Конфигураций: 262
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 
@@ -66,13 +66,13 @@
 
 ## SAMSON | GPT
 - Назначение: Узлы с успешной HTTP-проверкой ChatGPT
-- Конфигураций: 60
+- Конфигураций: 55
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt
 - QR: QR/SAMSON_GPT.png
 
 ## SAMSON | GEMINI
 - Назначение: Узлы с успешной HTTP-проверкой Gemini
-- Конфигураций: 46
+- Конфигураций: 47
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt
 - QR: QR/SAMSON_GEMINI.png
 
@@ -84,7 +84,7 @@
 
 ## SAMSON | TELEGRAM
 - Назначение: Узлы с успешной HTTP-проверкой Telegram
-- Конфигураций: 63
+- Конфигураций: 60
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt
 - QR: QR/SAMSON_TELEGRAM.png
 
@@ -162,7 +162,7 @@
 
 ## SAMSON | TEST
 - Назначение: Технически импортируемые кандидаты без успешного общего теста; не означает неисправность
-- Конфигураций: 151
+- Конфигураций: 150
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
 - QR: QR/SAMSON_TEST.png
 
