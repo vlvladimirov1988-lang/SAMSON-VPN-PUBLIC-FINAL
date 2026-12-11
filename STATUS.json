@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T17:25:51.748690+00:00",
+  "built_utc": "2026-12-11T17:26:55.295200+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -298,17 +298,6 @@
   "note": "Subscription files are public GitHub RAW URLs and are not protected by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP and throughput are never guessed.",
   "exclusive_count": 0,
   "family_count": 72,
-  "personal_status": {
-    "project": "SAMSON_GLOBAL_PERSONAL",
-    "built_utc": "2026-12-11T17:25:52.057471+00:00",
-    "source_snapshot_sha256": "fbcf104f79f3a1c236ebbc78f8ba4e3f8ec1225b18b982be1808a6fb89caaada",
-    "network_test_reports_fresh": true,
-    "status": "READY",
-    "personal_count": 20,
-    "backup_count": 20,
-    "selection": "WORKING traffic verified; measured latency; one best profile per host; private repository only",
-    "public_publication": false
-  },
   "service_failure_reasons": {
     "GPT": {
       "ConnectionError": 497,
