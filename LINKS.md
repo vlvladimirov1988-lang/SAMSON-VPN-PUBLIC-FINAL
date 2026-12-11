@@ -166,3 +166,7 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
 - QR: QR/SAMSON_TEST.png
 
+
+## 📊 Отчёты и контроль качества
+- Проверка доступности RAW-ссылок: [SAMSON_LINK_CHECK_REPORT.md](SAMSON_LINK_CHECK_REPORT.md)
+- Статистика актуальных WORKING-конфигураций: [SAMSON_PROTOCOL_STATS.json](SAMSON_PROTOCOL_STATS.json)
