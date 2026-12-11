@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T13:46:17.750291+00:00",
+  "built_utc": "2026-12-11T13:50:56.969176+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -13,7 +13,7 @@
   "test_results_fresh": true,
   "candidate_count": 215,
   "measured_working_count": 143,
-  "exclusive_count": 343,
+  "exclusive_working_digest_count": 343,
   "exclusive_requires_fresh_working_test": true,
   "source_freshness": {
     "schema_version": 1,
@@ -267,5 +267,6 @@
     }
   },
   "delivery_access": "CLOUDFLARE_R2_WORKER",
-  "note": "Subscriptions are delivered through the authenticated Cloudflare Worker backed by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed."
+  "note": "Subscriptions are delivered through the authenticated Cloudflare Worker backed by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
+  "exclusive_count": 338
 }
