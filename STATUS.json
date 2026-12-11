@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T15:37:07.753256+00:00",
+  "built_utc": "2026-12-11T15:39:49.500667+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -283,7 +283,7 @@
       "note": "WHITE/BLACK label follows source list semantics; CIDR/SNI rules are not proxy profiles."
     }
   },
-  "delivery_access": "CLOUDFLARE_R2_WORKER",
-  "note": "Subscriptions are delivered through the authenticated Cloudflare Worker backed by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
+  "delivery_access": "PUBLIC_GITHUB_RAW",
+  "note": "Subscription files are public GitHub RAW URLs and are not protected by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP and throughput are never guessed.",
   "exclusive_count": 0
 }
