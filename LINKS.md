@@ -10,6 +10,12 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
+## EXCLUSIVE
+- Назначение: Только уникальные узлы со свежим статусом WORKING после проверки передачи трафика; все подтверждённые профили, по измеренной задержке и разбросу
+- Конфигураций: 338
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt
+- QR: QR/SAMSON_EXCLUSIVE.png
+
 ## CANDIDATES
 - Назначение: Все уникальные конфигурации с sing-box PASS или Xray-core PASS для XHTTP; подключение не гарантируется
 - Конфигураций: 215

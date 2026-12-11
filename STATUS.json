@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T13:31:47.446822+00:00",
+  "built_utc": "2026-12-11T13:45:43.687238+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -13,6 +13,8 @@
   "test_results_fresh": true,
   "candidate_count": 215,
   "measured_working_count": 143,
+  "exclusive_count": 343,
+  "exclusive_requires_fresh_working_test": true,
   "source_freshness": {
     "schema_version": 1,
     "updated_utc": "2026-12-11T10:15:44.217065+00:00",
@@ -105,6 +107,13 @@
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt",
       "status": "READY",
       "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
+    },
+    "EXCLUSIVE": {
+      "file": "SAMSON_EXCLUSIVE.txt",
+      "count": 338,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt",
+      "status": "READY",
+      "description": "Только уникальные узлы со свежим статусом WORKING после проверки передачи трафика; все подтверждённые профили, по измеренной задержке и разбросу"
     },
     "CANDIDATES": {
       "file": "SAMSON_CANDIDATES.txt",
