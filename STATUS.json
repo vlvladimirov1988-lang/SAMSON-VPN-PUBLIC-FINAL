@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T20:14:59.735080+00:00",
+  "built_utc": "2026-12-11T20:17:36.271129+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -376,6 +376,7 @@
     "BLACK",
     "GLOBAL"
   ],
+  "family_membership_policy": "Every proxy uses the short FAMILY display label; category memberships are preserved in this manifest and used for round-robin ordering.",
   "family_unique_connections": 260,
   "family_excluded_categories": {
     "TUIC": "Not supported by the selected OneOk app; available separately in the protocol export if present."
