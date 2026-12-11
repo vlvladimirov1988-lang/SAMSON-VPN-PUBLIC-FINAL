@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T20:19:49.351968+00:00",
+  "built_utc": "2026-12-11T20:20:53.513050+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -14,29 +14,22 @@
   "test_results_fresh": true,
   "service_test_fresh": true,
   "service_counts": {
-    "GPT": 213,
-    "GEM": 176,
+    "GPT": 216,
+    "GEM": 179,
     "YT": 217,
     "TG": 221,
-    "AI_READY": 164,
-    "EXCLUSIVE": 152,
-    "FAMILY": 260
+    "EXCLUSIVE": 160,
+    "AI_READY": 166,
+    "FAMILY": 212
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
-  "oneok_protocol_counts": {
-    "HYSTERIA2": 5,
-    "VMESS": 101,
-    "VLESS": 153,
-    "TROJAN": 1
-  },
-  "oneok_working_count": 260,
-  "measured_working_count": 113,
-  "measured_working_profile_count": 261,
-  "latency_ranked_host_count": 113,
-  "stability_ranked_host_count": 113,
-  "exclusive_working_digest_count": 152,
-  "ai_ready_count": 164,
+  "measured_working_count": 107,
+  "measured_working_profile_count": 241,
+  "latency_ranked_host_count": 107,
+  "stability_ranked_host_count": 107,
+  "exclusive_working_digest_count": 160,
+  "ai_ready_count": 166,
   "exclusive_requires_all_four_http_services": true,
   "source_freshness": {
     "schema_version": 1,
@@ -131,47 +124,26 @@
       "status": "READY",
       "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
     },
-    "ONEOK": {
-      "file": "SAMSON_ONEOK.txt",
-      "count": 260,
-      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK.txt",
-      "status": "READY",
-      "description": "Только актуальные WORKING-профили VLESS, VMess, Hysteria2 и Trojan; брендированные имена по протоколам"
-    },
-    "ONEOK_BACKUP": {
-      "file": "SAMSON_ONEOK_BACKUP.txt",
-      "count": 260,
-      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt",
-      "status": "READY",
-      "description": "Резервная копия основной OneOk-подписки; тот же проверенный набор WORKING-профилей"
-    },
-    "WORKING_ALL": {
-      "file": "SAMSON_WORKING_ALL.txt",
-      "count": 260,
-      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_WORKING_ALL.txt",
-      "status": "READY",
-      "description": "Полный список актуальных уникальных WORKING-подключений поддерживаемых OneOk протоколов"
-    },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",
-      "count": 152,
+      "count": 160,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt",
       "status": "READY",
-      "description": "Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей"
+      "description": "Только WORKING-узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей"
     },
     "AI_READY": {
       "file": "SAMSON_AI_READY.txt",
-      "count": 164,
+      "count": 166,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
       "status": "READY",
-      "description": "Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
+      "description": "WORKING-узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
     },
     "FAMILY": {
       "file": "SAMSON_FAMILY.txt",
-      "count": 260,
+      "count": 212,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
       "status": "READY",
-      "description": "Единая семейная подписка: все доступные категории репозитория; только текущие WORKING-подключения поддерживаемых OneOk протоколов; все категории отражены в имени каждого профиля, подключения без дублей и чередуются"
+      "description": "Семейная подборка: только WORKING-узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram"
     },
     "CANDIDATES": {
       "file": "SAMSON_CANDIDATES.txt",
@@ -196,49 +168,49 @@
     },
     "GPT": {
       "file": "SAMSON_GPT.txt",
-      "count": 52,
+      "count": 50,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt",
       "status": "READY",
-      "description": "Узлы с успешной HTTP-проверкой ChatGPT"
+      "description": "WORKING-узлы с успешной HTTP-проверкой ChatGPT"
     },
     "GEMINI": {
       "file": "SAMSON_GEMINI.txt",
-      "count": 51,
+      "count": 52,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt",
       "status": "READY",
-      "description": "Узлы с успешной HTTP-проверкой Gemini"
+      "description": "WORKING-узлы с успешной HTTP-проверкой Gemini"
     },
     "YOUTUBE": {
       "file": "SAMSON_YOUTUBE.txt",
-      "count": 55,
+      "count": 56,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt",
       "status": "READY",
-      "description": "Узлы с успешной HTTP-проверкой YouTube"
+      "description": "WORKING-узлы с успешной HTTP-проверкой YouTube"
     },
     "TELEGRAM": {
       "file": "SAMSON_TELEGRAM.txt",
-      "count": 58,
+      "count": 56,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt",
       "status": "READY",
-      "description": "Узлы с успешной HTTP-проверкой Telegram"
+      "description": "WORKING-узлы с успешной HTTP-проверкой Telegram"
     },
     "VLESS": {
       "file": "SAMSON_VLESS.txt",
-      "count": 409,
+      "count": 201,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VLESS.txt",
       "status": "READY",
       "description": "Только VLESS URI; поддержка зависит от клиента и параметров транспорта"
     },
     "VMESS": {
       "file": "SAMSON_VMESS.txt",
-      "count": 155,
+      "count": 0,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VMESS.txt",
-      "status": "READY",
+      "status": "EMPTY_SOURCE",
       "description": "Только VMess URI; поддержка зависит от клиента и параметров транспорта"
     },
     "TROJAN": {
       "file": "SAMSON_TROJAN.txt",
-      "count": 5,
+      "count": 4,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TROJAN.txt",
       "status": "READY",
       "description": "Только Trojan URI; поддержка зависит от клиента и параметров транспорта"
@@ -252,7 +224,7 @@
     },
     "HYSTERIA2": {
       "file": "SAMSON_HYSTERIA2.txt",
-      "count": 36,
+      "count": 10,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_HYSTERIA2.txt",
       "status": "READY",
       "description": "Только Hysteria2 URI; требуется клиент с поддержкой Hysteria2"
@@ -308,7 +280,7 @@
     },
     "TEST": {
       "file": "SAMSON_TEST.txt",
-      "count": 151,
+      "count": 156,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt",
       "status": "READY",
       "description": "Технически импортируемые кандидаты без успешного общего теста; не означает неисправность"
@@ -324,71 +296,14 @@
       "note": "WHITE/BLACK label follows source list semantics; CIDR/SNI rules are not proxy profiles."
     }
   },
-  "family_category_counts": {
-    "TOP10": 10,
-    "TOP20": 20,
-    "TOP30": 30,
-    "FAST": 100,
-    "STABLE": 100,
-    "PREMIUM": 50,
-    "EXCLUSIVE": 151,
-    "AI_READY": 163,
-    "GPT": 52,
-    "GEMINI": 51,
-    "YOUTUBE": 55,
-    "TELEGRAM": 58,
-    "VLESS": 153,
-    "VMESS": 101,
-    "TROJAN": 1,
-    "SHADOWSOCKS": 0,
-    "HYSTERIA2": 5,
-    "IOS": 64,
-    "ANDROID": 64,
-    "CANDIDATES": 64,
-    "TEST": 0,
-    "WHITE": 10,
-    "BLACK": 250,
-    "GLOBAL": 260
-  },
-  "family_category_order": [
-    "TOP10",
-    "TOP20",
-    "TOP30",
-    "FAST",
-    "STABLE",
-    "PREMIUM",
-    "EXCLUSIVE",
-    "AI_READY",
-    "GPT",
-    "GEMINI",
-    "YOUTUBE",
-    "TELEGRAM",
-    "VLESS",
-    "VMESS",
-    "TROJAN",
-    "SHADOWSOCKS",
-    "HYSTERIA2",
-    "IOS",
-    "ANDROID",
-    "CANDIDATES",
-    "TEST",
-    "WHITE",
-    "BLACK",
-    "GLOBAL"
-  ],
-  "family_membership_policy": "Every proxy uses the short FAMILY display label; category memberships are preserved in this manifest and used for round-robin ordering.",
-  "family_unique_connections": 260,
-  "family_excluded_categories": {
-    "TUIC": "Not supported by the selected OneOk app; available separately in the protocol export if present."
-  },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscriptions are served from the public GitHub Raw repository. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
-  "exclusive_count": 152,
+  "exclusive_count": 160,
   "personal_generation": {
     "status": "READY",
     "personal_count": 20,
     "backup_count": 20,
     "public_publication": false
   },
-  "family_count": 260
+  "family_count": 212
 }
