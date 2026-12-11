@@ -11,20 +11,20 @@
 - QR: QR/SAMSON_GLOBAL.png
 
 ## 🇷🇺 💎 SAMSON | EXCLUSIVE
-- Назначение: Только WORKING-узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
-- Конфигураций: 145
+- Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
+- Конфигураций: 152
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt
 - QR: QR/SAMSON_EXCLUSIVE.png
 
 ## 🇷🇺 🧠 SAMSON | AI_READY
-- Назначение: WORKING-узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
-- Конфигураций: 166
+- Назначение: Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
+- Конфигураций: 164
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
 
 ## 🇷🇺 👨‍👩‍👦 SAMSON | FAMILY
-- Назначение: Семейная подборка: только WORKING-узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram
-- Конфигураций: 195
+- Назначение: Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами
+- Конфигураций: 200
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 
@@ -47,25 +47,25 @@
 - QR: QR/SAMSON_ANDROID.png
 
 ## 🇷🇺 🧠 SAMSON | GPT
-- Назначение: WORKING-узлы с успешной HTTP-проверкой ChatGPT
-- Конфигураций: 63
+- Назначение: Узлы с успешной HTTP-проверкой ChatGPT
+- Конфигураций: 52
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt
 - QR: QR/SAMSON_GPT.png
 
 ## 🇷🇺 🧠 SAMSON | GEMINI
-- Назначение: WORKING-узлы с успешной HTTP-проверкой Gemini
-- Конфигураций: 55
+- Назначение: Узлы с успешной HTTP-проверкой Gemini
+- Конфигураций: 51
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt
 - QR: QR/SAMSON_GEMINI.png
 
 ## 🇷🇺 🌐 SAMSON | YOUTUBE
-- Назначение: WORKING-узлы с успешной HTTP-проверкой YouTube
-- Конфигураций: 65
+- Назначение: Узлы с успешной HTTP-проверкой YouTube
+- Конфигураций: 55
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt
 - QR: QR/SAMSON_YOUTUBE.png
 
 ## 🇷🇺 🌐 SAMSON | TELEGRAM
-- Назначение: WORKING-узлы с успешной HTTP-проверкой Telegram
+- Назначение: Узлы с успешной HTTP-проверкой Telegram
 - Конфигураций: 58
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt
 - QR: QR/SAMSON_TELEGRAM.png
@@ -144,7 +144,7 @@
 
 ## 🇷🇺 🧪 SAMSON | TEST
 - Назначение: Технически импортируемые кандидаты без успешного общего теста; не означает неисправность
-- Конфигураций: 147
+- Конфигураций: 151
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
 - QR: QR/SAMSON_TEST.png
 

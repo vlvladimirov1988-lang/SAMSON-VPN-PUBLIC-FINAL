@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T18:27:50.290610+00:00",
+  "built_utc": "2026-12-11T19:32:41.086942+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -14,22 +14,22 @@
   "test_results_fresh": true,
   "service_test_fresh": true,
   "service_counts": {
-    "GPT": 225,
-    "GEM": 172,
-    "YT": 221,
-    "TG": 194,
-    "EXCLUSIVE": 145,
-    "AI_READY": 166,
-    "FAMILY": 195
+    "GPT": 213,
+    "GEM": 176,
+    "YT": 217,
+    "TG": 221,
+    "AI_READY": 164,
+    "EXCLUSIVE": 152,
+    "FAMILY": 200
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
-  "measured_working_count": 117,
-  "measured_working_profile_count": 254,
-  "latency_ranked_host_count": 117,
-  "stability_ranked_host_count": 117,
-  "exclusive_working_digest_count": 145,
-  "ai_ready_count": 166,
+  "measured_working_count": 113,
+  "measured_working_profile_count": 261,
+  "latency_ranked_host_count": 113,
+  "stability_ranked_host_count": 113,
+  "exclusive_working_digest_count": 152,
+  "ai_ready_count": 164,
   "exclusive_requires_all_four_http_services": true,
   "source_freshness": {
     "schema_version": 1,
@@ -126,24 +126,24 @@
     },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",
-      "count": 145,
+      "count": 152,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt",
       "status": "READY",
-      "description": "Только WORKING-узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей"
+      "description": "Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей"
     },
     "AI_READY": {
       "file": "SAMSON_AI_READY.txt",
-      "count": 166,
+      "count": 164,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
       "status": "READY",
-      "description": "WORKING-узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
+      "description": "Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
     },
     "FAMILY": {
       "file": "SAMSON_FAMILY.txt",
-      "count": 195,
+      "count": 200,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
       "status": "READY",
-      "description": "Семейная подборка: только WORKING-узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram"
+      "description": "Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами"
     },
     "CANDIDATES": {
       "file": "SAMSON_CANDIDATES.txt",
@@ -168,31 +168,31 @@
     },
     "GPT": {
       "file": "SAMSON_GPT.txt",
-      "count": 63,
+      "count": 52,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt",
       "status": "READY",
-      "description": "WORKING-узлы с успешной HTTP-проверкой ChatGPT"
+      "description": "Узлы с успешной HTTP-проверкой ChatGPT"
     },
     "GEMINI": {
       "file": "SAMSON_GEMINI.txt",
-      "count": 55,
+      "count": 51,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt",
       "status": "READY",
-      "description": "WORKING-узлы с успешной HTTP-проверкой Gemini"
+      "description": "Узлы с успешной HTTP-проверкой Gemini"
     },
     "YOUTUBE": {
       "file": "SAMSON_YOUTUBE.txt",
-      "count": 65,
+      "count": 55,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt",
       "status": "READY",
-      "description": "WORKING-узлы с успешной HTTP-проверкой YouTube"
+      "description": "Узлы с успешной HTTP-проверкой YouTube"
     },
     "TELEGRAM": {
       "file": "SAMSON_TELEGRAM.txt",
       "count": 58,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt",
       "status": "READY",
-      "description": "WORKING-узлы с успешной HTTP-проверкой Telegram"
+      "description": "Узлы с успешной HTTP-проверкой Telegram"
     },
     "VLESS": {
       "file": "SAMSON_VLESS.txt",
@@ -280,7 +280,7 @@
     },
     "TEST": {
       "file": "SAMSON_TEST.txt",
-      "count": 147,
+      "count": 151,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt",
       "status": "READY",
       "description": "Технически импортируемые кандидаты без успешного общего теста; не означает неисправность"
@@ -298,12 +298,12 @@
   },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscriptions are served from the public GitHub Raw repository. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
-  "exclusive_count": 145,
+  "exclusive_count": 152,
   "personal_generation": {
     "status": "READY",
     "personal_count": 20,
     "backup_count": 20,
     "public_publication": false
   },
-  "family_count": 195
+  "family_count": 200
 }
