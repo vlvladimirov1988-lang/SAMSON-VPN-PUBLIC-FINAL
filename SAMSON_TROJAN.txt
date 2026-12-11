@@ -1,4 +1,4 @@
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#[GPT|GEM|YT] 960ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Hong Kong | [BL]
-trojan://UX82473651@91.199.84.180:443?security=tls&sni=still-goose.otter826.click#SAMSON_TROJAN-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
-trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#SAMSON_TROJAN-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
-trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=/&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#SAMSON_TROJAN-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%B7%F0%9F%87%BA %F0%9F%94%8C SAMSON | TROJAN | TROJAN | TRAFFIC-VERIFIED PING-960MS GPT%2BGEM%2BYT SAMPLES-3 | Hong Kong%2C Hong Kong | [BL]
+trojan://UX82473651@91.199.84.180:443?security=tls&sni=still-goose.otter826.click#%F0%9F%87%B7%F0%9F%87%BA %E2%9A%A0%EF%B8%8F SAMSON | TROJAN | TROJAN | TEMPORARY-ERROR PING-NA NO-SERVICE SAMPLES-UNKNOWN | Hong Kong%2C Hong Kong | [BL]
+trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#%F0%9F%87%B7%F0%9F%87%BA %E2%9A%A0%EF%B8%8F SAMSON | TROJAN | TROJAN | TEMPORARY-ERROR PING-NA NO-SERVICE SAMPLES-UNKNOWN | Taiwan%2C Taipei | [BL]
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=/&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#%F0%9F%87%B7%F0%9F%87%BA %E2%9A%A0%EF%B8%8F SAMSON | TROJAN | TROJAN | TEMPORARY-ERROR PING-NA NO-SERVICE SAMPLES-UNKNOWN | %F0%9F%8C%90 Anycast-IP |       | [BL]

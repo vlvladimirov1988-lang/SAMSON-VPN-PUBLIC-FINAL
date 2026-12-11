@@ -4,139 +4,139 @@
 Не публикуйте конфигурации с действующими учётными данными.
 Свежесть источников: 8/8 обновлены в последнем цикле; детали — SOURCE_STATUS.json.
 
-## GLOBAL
+## 🇷🇺 🌐 SAMSON | GLOBAL
 - Назначение: Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена
-- Конфигураций: 599
+- Конфигураций: 605
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
-## EXCLUSIVE
+## 🇷🇺 💎 SAMSON | EXCLUSIVE
 - Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
 - Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt
 - QR: QR/SAMSON_EXCLUSIVE.png
 
-## AI_READY
+## 🇷🇺 🧠 SAMSON | AI_READY
 - Назначение: Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
 - Конфигураций: 184
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
 
-## CANDIDATES
+## 🇷🇺 🧪 SAMSON | CANDIDATES
 - Назначение: Все уникальные конфигурации с sing-box PASS или Xray-core PASS для XHTTP; подключение не гарантируется
 - Конфигураций: 215
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_CANDIDATES.txt
 - QR: QR/SAMSON_CANDIDATES.png
 
-## IOS
+## 🇷🇺 📱 SAMSON | IOS
 - Назначение: Кандидатный пул для iOS; совместимость зависит от конкретного приложения и его версии
 - Конфигураций: 215
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_IOS.txt
 - QR: QR/SAMSON_IOS.png
 
-## ANDROID
+## 🇷🇺 📱 SAMSON | ANDROID
 - Назначение: Кандидатный пул для Android; совместимость зависит от конкретного приложения и его версии
 - Конфигураций: 215
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ANDROID.txt
 - QR: QR/SAMSON_ANDROID.png
 
-## GPT
+## 🇷🇺 🧠 SAMSON | GPT
 - Назначение: Узлы с успешной HTTP-проверкой ChatGPT
 - Конфигураций: 60
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt
 - QR: QR/SAMSON_GPT.png
 
-## GEMINI
+## 🇷🇺 🧠 SAMSON | GEMINI
 - Назначение: Узлы с успешной HTTP-проверкой Gemini
 - Конфигураций: 55
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt
 - QR: QR/SAMSON_GEMINI.png
 
-## YOUTUBE
+## 🇷🇺 🌐 SAMSON | YOUTUBE
 - Назначение: Узлы с успешной HTTP-проверкой YouTube
 - Конфигураций: 64
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt
 - QR: QR/SAMSON_YOUTUBE.png
 
-## TELEGRAM
+## 🇷🇺 🌐 SAMSON | TELEGRAM
 - Назначение: Узлы с успешной HTTP-проверкой Telegram
 - Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt
 - QR: QR/SAMSON_TELEGRAM.png
 
-## VLESS
+## 🇷🇺 🔌 SAMSON | VLESS
 - Назначение: Только VLESS URI; поддержка зависит от клиента и параметров транспорта
 - Конфигураций: 201
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VLESS.txt
 - QR: QR/SAMSON_VLESS.png
 
-## VMESS
+## 🇷🇺 🔌 SAMSON | VMESS
 - Назначение: Только VMess URI; поддержка зависит от клиента и параметров транспорта
 - Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VMESS.txt
 - QR: QR/SAMSON_VMESS.png
 
-## TROJAN
+## 🇷🇺 🔌 SAMSON | TROJAN
 - Назначение: Только Trojan URI; поддержка зависит от клиента и параметров транспорта
 - Конфигураций: 4
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TROJAN.txt
 - QR: QR/SAMSON_TROJAN.png
 
-## SHADOWSOCKS
+## 🇷🇺 🔌 SAMSON | SHADOWSOCKS
 - Назначение: Только Shadowsocks URI; формат и шифр должны поддерживаться клиентом
 - Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_SHADOWSOCKS.txt
 - QR: QR/SAMSON_SHADOWSOCKS.png
 
-## HYSTERIA2
+## 🇷🇺 🔌 SAMSON | HYSTERIA2
 - Назначение: Только Hysteria2 URI; требуется клиент с поддержкой Hysteria2
 - Конфигураций: 10
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_HYSTERIA2.txt
 - QR: QR/SAMSON_HYSTERIA2.png
 
-## TUIC
+## 🇷🇺 🔌 SAMSON | TUIC
 - Назначение: Только TUIC URI; требуется клиент с поддержкой TUIC
 - Конфигураций: 0
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TUIC.txt
 - QR: QR/SAMSON_TUIC.png
 
-## FAST
+## 🇷🇺 ⚡ SAMSON | FAST
 - Назначение: Минимальная измеренная задержка
 - Конфигураций: 100
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAST.txt
 - QR: QR/SAMSON_FAST.png
 
-## STABLE
+## 🇷🇺 🛡️ SAMSON | STABLE
 - Назначение: Наименьший разброс замеров
 - Конфигураций: 100
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_STABLE.txt
 - QR: QR/SAMSON_STABLE.png
 
-## PREMIUM
+## 🇷🇺 💎 SAMSON | PREMIUM
 - Назначение: Короткий список с приоритетом стабильности
 - Конфигураций: 50
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_PREMIUM.txt
 - QR: QR/SAMSON_PREMIUM.png
 
-## TOP10
+## 🇷🇺 🔥 SAMSON | TOP10
 - Назначение: 10 узлов с минимальной измеренной задержкой
 - Конфигураций: 10
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TOP10.txt
 - QR: QR/SAMSON_TOP10.png
 
-## TOP20
+## 🇷🇺 🔥 SAMSON | TOP20
 - Назначение: 20 узлов с минимальной измеренной задержкой
 - Конфигураций: 20
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TOP20.txt
 - QR: QR/SAMSON_TOP20.png
 
-## TOP30
+## 🇷🇺 🔥 SAMSON | TOP30
 - Назначение: 30 узлов с минимальной измеренной задержкой
 - Конфигураций: 30
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TOP30.txt
 - QR: QR/SAMSON_TOP30.png
 
-## TEST
+## 🇷🇺 🧪 SAMSON | TEST
 - Назначение: Технически импортируемые кандидаты без успешного общего теста; не означает неисправность
 - Конфигураций: 151
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
