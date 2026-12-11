@@ -42,7 +42,7 @@
 
 ## 🇷🇺 👨‍👩‍👦 SAMSON | FAMILY
 - Назначение: Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами
-- Конфигураций: 200
+- Конфигураций: 260
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 
@@ -166,7 +166,3 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
 - QR: QR/SAMSON_TEST.png
 
-
-## 📊 Отчёты и контроль качества
-- Проверка доступности RAW-ссылок: [SAMSON_LINK_CHECK_REPORT.md](SAMSON_LINK_CHECK_REPORT.md)
-- Статистика актуальных WORKING-конфигураций: [SAMSON_PROTOCOL_STATS.json](SAMSON_PROTOCOL_STATS.json)
