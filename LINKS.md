@@ -12,7 +12,7 @@
 
 ## FAMILY
 - Назначение: Только профили с подтверждённой передачей трафика и минимум 3 из 4 успешных проверок GPT, Gemini, YouTube, Telegram
-- Конфигураций: 148
+- Конфигураций: 72
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 

@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T17:25:33.593188+00:00",
+  "built_utc": "2026-12-11T17:25:51.748690+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -124,7 +124,7 @@
     },
     "FAMILY": {
       "file": "SAMSON_FAMILY.txt",
-      "count": 148,
+      "count": 72,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
       "status": "READY",
       "description": "Только профили с подтверждённой передачей трафика и минимум 3 из 4 успешных проверок GPT, Gemini, YouTube, Telegram"
@@ -297,10 +297,10 @@
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscription files are public GitHub RAW URLs and are not protected by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP and throughput are never guessed.",
   "exclusive_count": 0,
-  "family_count": 148,
+  "family_count": 72,
   "personal_status": {
     "project": "SAMSON_GLOBAL_PERSONAL",
-    "built_utc": "2026-12-11T17:25:33.940117+00:00",
+    "built_utc": "2026-12-11T17:25:52.057471+00:00",
     "source_snapshot_sha256": "fbcf104f79f3a1c236ebbc78f8ba4e3f8ec1225b18b982be1808a6fb89caaada",
     "network_test_reports_fresh": true,
     "status": "READY",
