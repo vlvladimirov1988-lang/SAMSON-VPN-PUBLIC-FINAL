@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T19:56:42.318872+00:00",
+  "built_utc": "2026-12-11T19:57:29.332813+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -337,19 +337,18 @@
     "GEMINI": 51,
     "YOUTUBE": 55,
     "TELEGRAM": 58,
-    "VLESS": 60,
-    "VMESS": 0,
+    "VLESS": 153,
+    "VMESS": 101,
     "TROJAN": 1,
     "SHADOWSOCKS": 0,
-    "HYSTERIA2": 3,
+    "HYSTERIA2": 5,
     "IOS": 64,
     "ANDROID": 64,
     "CANDIDATES": 64,
     "TEST": 0,
     "WHITE": 10,
     "BLACK": 250,
-    "GLOBAL": 260,
-    "TUIC": 0
+    "GLOBAL": 260
   },
   "family_category_order": [
     "TOP10",
@@ -375,10 +374,12 @@
     "TEST",
     "WHITE",
     "BLACK",
-    "GLOBAL",
-    "TUIC"
+    "GLOBAL"
   ],
   "family_unique_connections": 260,
+  "family_excluded_categories": {
+    "TUIC": "Not supported by the selected OneOk app; available separately in the protocol export if present."
+  },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscriptions are served from the public GitHub Raw repository. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
   "exclusive_count": 152,
