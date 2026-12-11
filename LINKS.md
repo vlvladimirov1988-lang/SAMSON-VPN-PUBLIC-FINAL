@@ -1,6 +1,6 @@
 # SAMSON_GLOBAL_PUBLIC — ссылки подписок
 
-Подписки опубликованы в открытом GitHub Raw-репозитории.
+Подписки опубликованы по публичным GitHub RAW-ссылкам; файлы доступны всем по ссылке.
 Не публикуйте конфигурации с действующими учётными данными.
 Свежесть источников: 8/8 обновлены в последнем цикле; детали — SOURCE_STATUS.json.
 
@@ -18,15 +18,9 @@
 
 ## AI_READY
 - Назначение: Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
-- Конфигураций: 166
+- Конфигураций: 164
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
-
-## FAMILY
-- Назначение: Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами
-- Конфигураций: 161
-- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
-- QR: QR/SAMSON_FAMILY.png
 
 ## CANDIDATES
 - Назначение: Все уникальные конфигурации с sing-box PASS или Xray-core PASS для XHTTP; подключение не гарантируется
@@ -48,19 +42,19 @@
 
 ## GPT
 - Назначение: Узлы с успешной HTTP-проверкой ChatGPT
-- Конфигураций: 53
+- Конфигураций: 58
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt
 - QR: QR/SAMSON_GPT.png
 
 ## GEMINI
 - Назначение: Узлы с успешной HTTP-проверкой Gemini
-- Конфигураций: 48
+- Конфигураций: 59
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt
 - QR: QR/SAMSON_GEMINI.png
 
 ## YOUTUBE
 - Назначение: Узлы с успешной HTTP-проверкой YouTube
-- Конфигураций: 56
+- Конфигураций: 61
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt
 - QR: QR/SAMSON_YOUTUBE.png
 
@@ -144,7 +138,7 @@
 
 ## TEST
 - Назначение: Технически импортируемые кандидаты без успешного общего теста; не означает неисправность
-- Конфигураций: 153
+- Конфигураций: 155
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
 - QR: QR/SAMSON_TEST.png
 
