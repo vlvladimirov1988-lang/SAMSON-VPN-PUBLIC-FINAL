@@ -1,0 +1,262 @@
+{
+  "project": "SAMSON_GLOBAL_PUBLIC",
+  "built_utc": "2026-12-11T13:09:54.913232+00:00",
+  "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
+  "ranking_methods": {
+    "FAST": "median latency then jitter; one best profile per host",
+    "STABLE": "jitter then median latency; one best profile per host",
+    "PREMIUM": "jitter then median latency; one best profile per host"
+  },
+  "source_snapshot_sha256": "fbcf104f79f3a1c236ebbc78f8ba4e3f8ec1225b18b982be1808a6fb89caaada",
+  "candidate_analysis_fresh": true,
+  "network_test_reports_fresh": true,
+  "test_results_fresh": true,
+  "candidate_count": 215,
+  "measured_working_count": 143,
+  "source_freshness": {
+    "schema_version": 1,
+    "updated_utc": "2026-12-11T10:15:44.217065+00:00",
+    "content_changed_utc": "2026-12-11T10:15:44.217065+00:00",
+    "checked_utc": "2026-12-11T10:15:44.217065+00:00",
+    "successful_sources": 8,
+    "changed_sources": 8,
+    "unchanged_sources": 0,
+    "total_sources": 8,
+    "sources": {
+      "BLACK_VLESS_RUS.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "70fa3dd84aa0d0d19ea9125f5f0e7f41b4ad6da767a1d86006d2e6a3ca37051d",
+        "bytes": 107457,
+        "error": ""
+      },
+      "BLACK_VLESS_RUS_mobile.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "285c5e90d0e91ae93df064eb76861847a81b3538ff8002f0d6832815e1cea747",
+        "bytes": 50668,
+        "error": ""
+      },
+      "BLACK_SS+All_RUS.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "2eed157ed6d864785132075b6bd157a65832763195438761612f0a5135de8b3e",
+        "bytes": 67569,
+        "error": ""
+      },
+      "BLACK_SS_WEAK_DPI_RUS.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "cd30884d0c19b41d67046032d4f8708757d6d7ea845ea99f8aa9eff505b23dab",
+        "bytes": 1827,
+        "error": ""
+      },
+      "Vless-Reality-White-Lists-Rus-Mobile.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "01c71bd86adf5f13553b8d616e9fec3a42964f6426e05f00be3286ab2ca8dc47",
+        "bytes": 17935,
+        "error": ""
+      },
+      "WHITE-CIDR-RU-all.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "d44d46cde6c0332df6147f9fd3ebe78592351a41290cfa8374edf8b7a9d9dec4",
+        "bytes": 17942,
+        "error": ""
+      },
+      "WHITE-CIDR-RU-checked.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "0ee24b0ac85df1a09d36fe9e9dbf36bdd3e804bc7a5118ee5175863e55f850d1",
+        "bytes": 7540,
+        "error": ""
+      },
+      "WHITE-SNI-RU-all.txt": {
+        "status": "UPDATED",
+        "last_success_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_content_change_utc": "2026-12-11T10:15:44.217065+00:00",
+        "last_checked_utc": "2026-12-11T10:15:44.217065+00:00",
+        "sha256": "db2f8acd08b5c114d0912614590b2bfed9d7d29e14c40ec30652a05066ff7ae1",
+        "bytes": 262,
+        "error": ""
+      }
+    },
+    "policy": "Failed downloads preserve last known good files and are explicitly marked STALE; no source is silently treated as fresh."
+  },
+  "subscriptions": {
+    "GLOBAL": {
+      "file": "SAMSON_GLOBAL.txt",
+      "count": 600,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt",
+      "status": "READY",
+      "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
+    },
+    "CANDIDATES": {
+      "file": "SAMSON_CANDIDATES.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_CANDIDATES.txt",
+      "status": "READY",
+      "description": "Все уникальные конфигурации с sing-box PASS или Xray-core PASS для XHTTP; подключение не гарантируется"
+    },
+    "IOS": {
+      "file": "SAMSON_IOS.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_IOS.txt",
+      "status": "READY",
+      "description": "Кандидатный пул для iOS; совместимость зависит от конкретного приложения и его версии"
+    },
+    "ANDROID": {
+      "file": "SAMSON_ANDROID.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ANDROID.txt",
+      "status": "READY",
+      "description": "Кандидатный пул для Android; совместимость зависит от конкретного приложения и его версии"
+    },
+    "GPT": {
+      "file": "SAMSON_GPT.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt",
+      "status": "READY",
+      "description": "Полный кандидатный пул для проверки ChatGPT; доступ к сервису отдельно не проверен"
+    },
+    "GEMINI": {
+      "file": "SAMSON_GEMINI.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt",
+      "status": "READY",
+      "description": "Полный кандидатный пул для проверки Gemini; доступ к сервису отдельно не проверен"
+    },
+    "YOUTUBE": {
+      "file": "SAMSON_YOUTUBE.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt",
+      "status": "READY",
+      "description": "Полный кандидатный пул для проверки YouTube; доступ к сервису отдельно не проверен"
+    },
+    "TELEGRAM": {
+      "file": "SAMSON_TELEGRAM.txt",
+      "count": 215,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt",
+      "status": "READY",
+      "description": "Полный кандидатный пул для проверки Telegram; доступ к сервису отдельно не проверен"
+    },
+    "VLESS": {
+      "file": "SAMSON_VLESS.txt",
+      "count": 201,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VLESS.txt",
+      "status": "READY",
+      "description": "Только VLESS URI; поддержка зависит от клиента и параметров транспорта"
+    },
+    "VMESS": {
+      "file": "SAMSON_VMESS.txt",
+      "count": 0,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VMESS.txt",
+      "status": "EMPTY_SOURCE",
+      "description": "Только VMess URI; поддержка зависит от клиента и параметров транспорта"
+    },
+    "TROJAN": {
+      "file": "SAMSON_TROJAN.txt",
+      "count": 4,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TROJAN.txt",
+      "status": "READY",
+      "description": "Только Trojan URI; поддержка зависит от клиента и параметров транспорта"
+    },
+    "SHADOWSOCKS": {
+      "file": "SAMSON_SHADOWSOCKS.txt",
+      "count": 0,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_SHADOWSOCKS.txt",
+      "status": "EMPTY_SOURCE",
+      "description": "Только Shadowsocks URI; формат и шифр должны поддерживаться клиентом"
+    },
+    "HYSTERIA2": {
+      "file": "SAMSON_HYSTERIA2.txt",
+      "count": 10,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_HYSTERIA2.txt",
+      "status": "READY",
+      "description": "Только Hysteria2 URI; требуется клиент с поддержкой Hysteria2"
+    },
+    "TUIC": {
+      "file": "SAMSON_TUIC.txt",
+      "count": 0,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TUIC.txt",
+      "status": "EMPTY_SOURCE",
+      "description": "Только TUIC URI; требуется клиент с поддержкой TUIC"
+    },
+    "FAST": {
+      "file": "SAMSON_FAST.txt",
+      "count": 100,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAST.txt",
+      "status": "READY",
+      "description": "Минимальная измеренная задержка"
+    },
+    "STABLE": {
+      "file": "SAMSON_STABLE.txt",
+      "count": 100,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_STABLE.txt",
+      "status": "READY",
+      "description": "Наименьший разброс замеров"
+    },
+    "PREMIUM": {
+      "file": "SAMSON_PREMIUM.txt",
+      "count": 50,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_PREMIUM.txt",
+      "status": "READY",
+      "description": "Короткий список с приоритетом стабильности"
+    },
+    "TOP10": {
+      "file": "SAMSON_TOP10.txt",
+      "count": 10,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TOP10.txt",
+      "status": "READY",
+      "description": "10 узлов с минимальной измеренной задержкой"
+    },
+    "TOP20": {
+      "file": "SAMSON_TOP20.txt",
+      "count": 20,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TOP20.txt",
+      "status": "READY",
+      "description": "20 узлов с минимальной измеренной задержкой"
+    },
+    "TOP30": {
+      "file": "SAMSON_TOP30.txt",
+      "count": 30,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TOP30.txt",
+      "status": "READY",
+      "description": "30 узлов с минимальной измеренной задержкой"
+    },
+    "TEST": {
+      "file": "SAMSON_TEST.txt",
+      "count": 120,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt",
+      "status": "READY",
+      "description": "Технически импортируемые кандидаты без успешного общего теста; не означает неисправность"
+    },
+    "WHITE": {
+      "import_count": 68,
+      "rules_count": 0,
+      "note": "WHITE/BLACK label follows source list semantics; CIDR/SNI rules are not proxy profiles."
+    },
+    "BLACK": {
+      "import_count": 537,
+      "rules_count": 0,
+      "note": "WHITE/BLACK label follows source list semantics; CIDR/SNI rules are not proxy profiles."
+    }
+  },
+  "delivery_access": "CLOUDFLARE_R2_WORKER",
+  "note": "Subscriptions are delivered through the authenticated Cloudflare Worker backed by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed."
+}
