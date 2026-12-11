@@ -41,8 +41,8 @@
 - QR: QR/SAMSON_AI_READY.png
 
 ## 🇷🇺 👨‍👩‍👦 SAMSON | FAMILY
-- Назначение: Семейная подборка: узлы с успешными HTTP-проверками минимум трёх из четырёх сервисов GPT, Gemini, YouTube и Telegram; сначала узлы с четырьмя успешными сервисами
-- Конфигураций: 260
+- Назначение: Единая семейная подписка: текущие WORKING-профили всех поддерживаемых категорий репозитория, категории чередуются; каждый URI публикуется один раз с названием своей категории
+- Конфигураций: 261
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 
