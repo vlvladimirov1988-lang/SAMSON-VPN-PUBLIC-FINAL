@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T19:33:17.566563+00:00",
+  "built_utc": "2026-12-11T19:34:01.711162+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -27,10 +27,10 @@
   "oneok_protocol_counts": {
     "HYSTERIA2": 5,
     "VMESS": 101,
-    "VLESS": 154,
+    "VLESS": 153,
     "TROJAN": 1
   },
-  "oneok_working_count": 261,
+  "oneok_working_count": 260,
   "measured_working_count": 113,
   "measured_working_profile_count": 261,
   "latency_ranked_host_count": 113,
@@ -133,14 +133,14 @@
     },
     "ONEOK": {
       "file": "SAMSON_ONEOK.txt",
-      "count": 261,
+      "count": 260,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK.txt",
       "status": "READY",
       "description": "Только актуальные WORKING-профили VLESS, VMess, Hysteria2 и Trojan; брендированные имена по протоколам"
     },
     "ONEOK_BACKUP": {
       "file": "SAMSON_ONEOK_BACKUP.txt",
-      "count": 261,
+      "count": 260,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt",
       "status": "READY",
       "description": "Резервная копия основной OneOk-подписки; тот же проверенный набор WORKING-профилей"

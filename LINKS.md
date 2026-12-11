@@ -12,13 +12,13 @@
 
 ## 🇷🇺 🌐 SAMSON | ONEOK
 - Назначение: Только актуальные WORKING-профили VLESS, VMess, Hysteria2 и Trojan; брендированные имена по протоколам
-- Конфигураций: 261
+- Конфигураций: 260
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK.txt
 - QR: QR/SAMSON_ONEOK.png
 
 ## 🇷🇺 🌐 SAMSON | ONEOK_BACKUP
 - Назначение: Резервная копия основной OneOk-подписки; тот же проверенный набор WORKING-профилей
-- Конфигураций: 261
+- Конфигураций: 260
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt
 - QR: QR/SAMSON_ONEOK_BACKUP.png
 
