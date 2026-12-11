@@ -10,6 +10,18 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
+## 🇷🇺 🌐 SAMSON | ONEOK
+- Назначение: Только актуальные WORKING-профили VLESS, VMess, Hysteria2 и Trojan; брендированные имена по протоколам
+- Конфигураций: 261
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK.txt
+- QR: QR/SAMSON_ONEOK.png
+
+## 🇷🇺 🌐 SAMSON | ONEOK_BACKUP
+- Назначение: Резервная копия основной OneOk-подписки; тот же проверенный набор WORKING-профилей
+- Конфигураций: 261
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt
+- QR: QR/SAMSON_ONEOK_BACKUP.png
+
 ## 🇷🇺 💎 SAMSON | EXCLUSIVE
 - Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
 - Конфигураций: 152
