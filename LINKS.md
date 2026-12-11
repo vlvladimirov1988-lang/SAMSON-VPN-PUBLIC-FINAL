@@ -41,7 +41,7 @@
 - QR: QR/SAMSON_AI_READY.png
 
 ## SAMSON | FAMILY
-- Назначение: Единая семейная подписка: текущие WORKING-подключения поддерживаемых OneOk протоколов; короткие имена FAMILY, категории и чередование сохранены в STATUS.json
+- Назначение: Единая семейная подписка: текущие WORKING-подключения поддерживаемых OneOk протоколов; короткие брендированные имена, категории и чередование сохранены в STATUS.json
 - Конфигураций: 262
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
