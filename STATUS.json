@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.4",
-  "built_utc": "2026-12-11T22:41:21.470725+00:00",
+  "built_utc": "2026-12-11T23:09:01.410223+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -14,24 +14,29 @@
   "test_results_fresh": true,
   "service_test_fresh": true,
   "service_counts": {
-    "GPT": 270,
-    "GEM": 223,
-    "YT": 270,
-    "TG": 269,
-    "AI_READY": 217,
-    "EXCLUSIVE": 201,
+    "GPT": 250,
+    "GEM": 214,
+    "YT": 254,
+    "TG": 256,
+    "AI_READY": 202,
+    "EXCLUSIVE": 191,
     "FAMILY": 288
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
-  "oneok_protocol_counts": {},
-  "oneok_working_count": 0,
-  "measured_working_count": 122,
+  "oneok_protocol_counts": {
+    "VMESS": 105,
+    "VLESS": 177,
+    "HYSTERIA2": 5,
+    "TROJAN": 1
+  },
+  "oneok_working_count": 288,
+  "measured_working_count": 121,
   "measured_working_profile_count": 289,
-  "latency_ranked_host_count": 122,
-  "stability_ranked_host_count": 122,
-  "exclusive_working_digest_count": 202,
-  "ai_ready_count": 218,
+  "latency_ranked_host_count": 121,
+  "stability_ranked_host_count": 121,
+  "exclusive_working_digest_count": 192,
+  "ai_ready_count": 203,
   "exclusive_requires_all_four_http_services": true,
   "source_freshness": {
     "schema_version": 1,
@@ -128,35 +133,35 @@
     },
     "ONEOK": {
       "file": "SAMSON_ONEOK.txt",
-      "count": 0,
+      "count": 288,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Только актуальные WORKING-профили VLESS, VMess, Hysteria2 и Trojan; брендированные имена по протоколам"
     },
     "ONEOK_BACKUP": {
       "file": "SAMSON_ONEOK_BACKUP.txt",
-      "count": 0,
+      "count": 288,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_ONEOK_BACKUP.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Резервная копия основной OneOk-подписки; тот же проверенный набор WORKING-профилей"
     },
     "WORKING_ALL": {
       "file": "SAMSON_WORKING_ALL.txt",
-      "count": 0,
+      "count": 288,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_WORKING_ALL.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Полный список актуальных уникальных WORKING-подключений поддерживаемых OneOk протоколов"
     },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",
-      "count": 201,
+      "count": 191,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_EXCLUSIVE.txt",
       "status": "READY",
       "description": "Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей"
     },
     "AI_READY": {
       "file": "SAMSON_AI_READY.txt",
-      "count": 217,
+      "count": 202,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
       "status": "READY",
       "description": "Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
@@ -191,28 +196,28 @@
     },
     "GPT": {
       "file": "SAMSON_GPT.txt",
-      "count": 76,
+      "count": 72,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой ChatGPT"
     },
     "GEMINI": {
       "file": "SAMSON_GEMINI.txt",
-      "count": 71,
+      "count": 66,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой Gemini"
     },
     "YOUTUBE": {
       "file": "SAMSON_YOUTUBE.txt",
-      "count": 80,
+      "count": 77,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой YouTube"
     },
     "TELEGRAM": {
       "file": "SAMSON_TELEGRAM.txt",
-      "count": 79,
+      "count": 80,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой Telegram"
@@ -303,7 +308,7 @@
     },
     "TEST": {
       "file": "SAMSON_TEST.txt",
-      "count": 132,
+      "count": 130,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt",
       "status": "READY",
       "description": "Технически импортируемые кандидаты без успешного общего теста; не означает неисправность"
@@ -326,23 +331,23 @@
     "FAST": 100,
     "STABLE": 100,
     "PREMIUM": 50,
-    "EXCLUSIVE": 201,
-    "AI_READY": 217,
-    "GPT": 76,
-    "GEMINI": 71,
-    "YOUTUBE": 80,
-    "TELEGRAM": 79,
-    "VLESS": 176,
-    "VMESS": 106,
+    "EXCLUSIVE": 191,
+    "AI_READY": 202,
+    "GPT": 72,
+    "GEMINI": 66,
+    "YOUTUBE": 77,
+    "TELEGRAM": 80,
+    "VLESS": 177,
+    "VMESS": 105,
     "TROJAN": 1,
     "SHADOWSOCKS": 0,
     "HYSTERIA2": 5,
-    "IOS": 83,
-    "ANDROID": 83,
-    "CANDIDATES": 83,
+    "IOS": 85,
+    "ANDROID": 85,
+    "CANDIDATES": 85,
     "TEST": 0,
-    "WHITE": 10,
-    "BLACK": 278,
+    "WHITE": 14,
+    "BLACK": 274,
     "GLOBAL": 288
   },
   "family_category_order": [
@@ -373,73 +378,185 @@
   ],
   "family_membership_policy": "Every profile uses the canonical short SAMSON | PROTOCOL | ENDPOINT label; FAMILY category memberships are preserved by connection digest in this manifest and used for round-robin ordering.",
   "family_memberships": {
-    "363e19f7e51898b9": [
+    "f1d93d1fb7c338fb": [
+      "FAST",
+      "VLESS",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "2519fc245e69b18b": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "b61f2f8d85881956": [
-      "EXCLUSIVE",
-      "AI_READY",
+    "c1f537582738e9a5": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "8212a5991e5d3d8c": [
+    "6128c53eaab01b25": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "66d1da206ba690f8": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "43b5db49b2d9f597": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "36de9c89467fdb7c": [
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "1330c5f5d20bddf6": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "87621ea58c6a8366": [
       "FAST",
       "STABLE",
       "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
       "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
-    "1330c5f5d20bddf6": [
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6bf219d6b9c43dd1": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ea225662db2115ac": [
-      "TOP20",
-      "TOP30",
-      "FAST",
+    "b1b7e140e32603b5": [
+      "STABLE",
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "7546c50a727dc036": [
+    "3085ec42e87c56da": [
       "EXCLUSIVE",
       "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
       "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
     "4dd2043f138f52da": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "27b4c25af4f4e0f6": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "076df9f94cc99516": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2a45ddfbbb19e882": [
+      "STABLE",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "33e36524c065642a": [
+      "FAST",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "4d63a9d73989d9f3": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "371c4345dd5e26e3": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "48c4b41c4e1f917e": [
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "c8036e4f6b8dc7f6": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "2d1f86976d5b4105": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e8e4a292415bc7ef": [
       "STABLE",
       "PREMIUM",
       "EXCLUSIVE",
@@ -453,67 +570,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "a70ee7b8de64fcb5": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "396f8dce75094e64": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "7fe74d84494b091d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d33defd717acbb08": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "5c02cbcbc51fce73": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f16745bf8ab452b8": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "773eaa507a9a014f": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "dea5fb57ccf8f80e": [
-      "FAST",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "a9c6f852486ab60a": [
-      "FAST",
+    "692f93dd34d49030": [
       "STABLE",
       "EXCLUSIVE",
       "AI_READY",
@@ -528,38 +585,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "a746a7d6b882b8c2": [
-      "FAST",
-      "GPT",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "fbf65e1131f1cf4d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f384138f8b582fca": [
-      "FAST",
-      "STABLE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "733eebb57ac52f65": [
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
+    "58ea8b6182ad2efb": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -573,17 +599,14 @@
       "BLACK",
       "GLOBAL"
     ],
-    "969fe64943d1ca75": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
+    "1f31a91aa7c3a713": [
       "EXCLUSIVE",
       "AI_READY",
-      "HYSTERIA2",
+      "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "35d7bb4c63d72fd7": [
+    "f50f32f79407eccb": [
       "GPT",
       "YOUTUBE",
       "TELEGRAM",
@@ -594,225 +617,10 @@
       "BLACK",
       "GLOBAL"
     ],
-    "f38b73cad30a9a50": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "b8e772cdb495ab54": [
-      "FAST",
-      "STABLE",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "faf8392fec66ed9d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "046ca3e85c0533fb": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "8d30f30bca4fe800": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "dbca51a9e218a14a": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6306eaa461b4d6fd": [
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "06c1b96698245629": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "567abb5f8e24f00b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "0196273600810618": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "b6f13ae3c8dd2efa": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "48f20f98e8b68394": [
-      "TOP30",
-      "FAST",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "06c403a99d14ceee": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "642a37cc52215729": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "bcfe4576c9e1d018": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d16807e21527abf0": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
+    "f1e93edeec7c805c": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c576a18db7db0fd8": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "0f6525c2943f9a7e": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3f962d4a484f6fca": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "4b3203fd44f7a2d7": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "WHITE",
-      "GLOBAL"
-    ],
-    "1ea46c105329dd66": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "79319f9488cc4fae": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "GPT",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "47438ffd8860fb7b": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
       "BLACK",
       "GLOBAL"
     ],
@@ -830,22 +638,632 @@
       "WHITE",
       "GLOBAL"
     ],
-    "f58d36dc3e9ed4b8": [
+    "151036cd10805a7a": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "8af809870996becb": [
+    "adf92e77e3dffceb": [
+      "FAST",
+      "STABLE",
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "e7e36a6372489dd5": [
+    "705c0c502035000c": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "1184871e4193df2e": [
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "TROJAN",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "8223cab786e343c4": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "cad834dcfebb01ef": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e548dd5651e14a45": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "046ca3e85c0533fb": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "01791d89967915e4": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ac224ff1c8be1cdf": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f3d9e311046298bb": [
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "d6b8eb59f78a3938": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "63b14144026459d8": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3262187a17951888": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9d10b91914746dd7": [
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ea225662db2115ac": [
       "TOP10",
       "TOP20",
       "TOP30",
+      "FAST",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3bcd0c2e13e0572d": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b007f44061b01b3f": [
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9e0e6e7ab6b7de2f": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "c028310595cb3973": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e2df8496e2a70caf": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "5674a140e7380b2a": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "40b5d5f87902d422": [
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7fe74d84494b091d": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "137443bf710dace1": [
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ea0679e761488cc2": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7c23cbc0a4166a05": [
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "5d9e8a1d964c54c2": [
+      "STABLE",
+      "PREMIUM",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b58c28c6802be7cc": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "975e961eed4395bb": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b7622c28a03a1eeb": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "69fce99916037d09": [
+      "STABLE",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a8584a4fc7c02a9f": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "521966ce6b76abc6": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a4cc3e0d51eafd75": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ea50e76caffd6cba": [
+      "STABLE",
+      "PREMIUM",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7a8a4373c64bb4d8": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "8b550c29656a710b": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3893181ef5671a75": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "249b66f9d35ab57f": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "c62861f4ffa22a98": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "396f8dce75094e64": [
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "5cbfd01fb1868077": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3f962d4a484f6fca": [
+      "STABLE",
+      "PREMIUM",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "8d30f30bca4fe800": [
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "8407c9bea4bc767c": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "969fe64943d1ca75": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "HYSTERIA2",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "56f34642aae3f5ae": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f0151e1eb7a9dd07": [
+      "STABLE",
+      "PREMIUM",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3df167dd4dc77c04": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a8a8b9ac954d4557": [
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "4a196b2341c2e1ea": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "eb7a00e7f1bd18ff": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "47438ffd8860fb7b": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "35d7bb4c63d72fd7": [
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "704863bf3d9f0ba3": [
+      "TOP30",
+      "FAST",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b806ae24e7426c7f": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "de31a96a87f57eee": [
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "5b9303b32f2fa806": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e7e36a6372489dd5": [
+      "TOP30",
+      "FAST",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "98998f00c5451d78": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7e4f92294747b91d": [
+      "TOP30",
+      "FAST",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3ee13b7a64be5211": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "e8f6e99e427d8e92": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3baff94191632733": [
+      "FAST",
+      "STABLE",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f640887f7a2908b0": [
+      "FAST",
+      "STABLE",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3bf557929af950d2": [
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "567e762fa77b5d00": [
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "567abb5f8e24f00b": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ac6eb55f099743ed": [
+      "FAST",
+      "STABLE",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a7acfc844c27d0fc": [
       "FAST",
       "STABLE",
       "PREMIUM",
@@ -855,8 +1273,18 @@
       "BLACK",
       "GLOBAL"
     ],
-    "87621ea58c6a8366": [
-      "FAST",
+    "009eaa554c29d2ff": [
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "d1cd9929d19ce49a": [
       "STABLE",
       "EXCLUSIVE",
       "AI_READY",
@@ -864,12 +1292,327 @@
       "BLACK",
       "GLOBAL"
     ],
-    "6dff1d202bfb11ff": [
+    "c2916e1b7dc9335c": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "8a3fb10ac3516690": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "d4bcb4510a5808d6": [
+      "STABLE",
+      "PREMIUM",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a06e0d514b1c25cc": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f1306ef1b8b9103e": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2493f13079549394": [
+      "EXCLUSIVE",
+      "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
     "8940655fc11bf593": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "d7f78cc0944f18a1": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "HYSTERIA2",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "99b7532fcc2aed93": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "dffda0857df377cc": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "eb8844d916a90aa9": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7b340c98cee07cce": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "110b424e1237ed19": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "8212a5991e5d3d8c": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "284d97b2fca508df": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "70dfc6322dc8ee37": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a661dc79714cf962": [
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "bcfe4576c9e1d018": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "66c46747467e633b": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9a16e1b2a6f7da89": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "c9562dd8278b9128": [
+      "STABLE",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "dbca51a9e218a14a": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "011a3bb4c1b78443": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "c8b862d9a2d7700b": [
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e1c4ddaaaaec47e9": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9f6be168724c22c0": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "80fee2a5f7f50444": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "cb095f5e73f01a89": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "972408ff638c136b": [
+      "STABLE",
+      "PREMIUM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "fc943e5329fb2e1b": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7bac551ffa66f1b8": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "964617208ff2b8e5": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "c0a25cade9fe584b": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "4b3203fd44f7a2d7": [
+      "FAST",
       "STABLE",
       "PREMIUM",
       "EXCLUSIVE",
@@ -878,14 +1621,28 @@
       "WHITE",
       "GLOBAL"
     ],
-    "81711f4e5eca67ca": [
+    "6bf219d6b9c43dd1": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ed3cad2251a2fde9": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "87ffe61cd645ba9e": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "d6b8eb59f78a3938": [
+    "733eebb57ac52f65": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -899,52 +1656,196 @@
       "BLACK",
       "GLOBAL"
     ],
-    "dffda0857df377cc": [
+    "9e3f610b9bf8272a": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "579f36931dbf9345": [
+      "FAST",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "577230d8ad2afcd1": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "6fae0e312fdb54b3": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a746a7d6b882b8c2": [
+      "FAST",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "afb9a73c6470a2e5": [
+      "STABLE",
+      "PREMIUM",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f38b73cad30a9a50": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "46dc2f64f5c3480c": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2fb425b2c3172bfb": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "0f6525c2943f9a7e": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "0196273600810618": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2abe3ea1a26ec82c": [
+      "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
     "295784dddf6381a0": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "2c2abe3fe22ed405": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3fee6d99b6b5a1ee": [
+      "TOP10",
+      "TOP20",
       "TOP30",
       "FAST",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "86acfe20209078db": [
+      "FAST",
       "STABLE",
-      "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
       "GEMINI",
       "YOUTUBE",
       "TELEGRAM",
-      "HYSTERIA2",
+      "VLESS",
       "IOS",
       "ANDROID",
       "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
-    "16c3250ac560a291": [
+    "fefa9e58e273579a": [
+      "FAST",
+      "STABLE",
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "d0dada48e81d1849": [
+    "63b6a9d031f2ee79": [
       "FAST",
       "STABLE",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "74cd3e94da831abd": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "d61cfe3b7b65da31": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "be1e0f53343bd604": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b8e772cdb495ab54": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -972,109 +1873,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "4e5839fcbc5a2159": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ec7679ea783cf4a6": [
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "8407c9bea4bc767c": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "2d1f86976d5b4105": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "964617208ff2b8e5": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e8f6e99e427d8e92": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "36de9c89467fdb7c": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f640887f7a2908b0": [
-      "FAST",
-      "STABLE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "2493f13079549394": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "5d9e8a1d964c54c2": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d0f3b03f2a6fb2b0": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "009eaa554c29d2ff": [
-      "FAST",
+    "d0dada48e81d1849": [
       "STABLE",
       "PREMIUM",
       "EXCLUSIVE",
@@ -1087,41 +1886,19 @@
       "IOS",
       "ANDROID",
       "CANDIDATES",
-      "WHITE",
+      "BLACK",
       "GLOBAL"
     ],
-    "f6ef7bb6f91f5544": [
+    "8af809870996becb": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "95d8c12d8b367d11": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "110b424e1237ed19": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "5df05bfd0a64bf45": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "5674a140e7380b2a": [
+    "781e4bc00fd32cd7": [
       "FAST",
       "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
       "GEMINI",
       "YOUTUBE",
       "TELEGRAM",
@@ -1129,13 +1906,22 @@
       "IOS",
       "ANDROID",
       "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "44d59107529ed4b5": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "1405b107d0bdfad6": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
       "BLACK",
       "GLOBAL"
     ],
     "991d0fd833b1ffe1": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -1149,329 +1935,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "46dc2f64f5c3480c": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "4a196b2341c2e1ea": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6f46483942e647e8": [
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "7b340c98cee07cce": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "704863bf3d9f0ba3": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9ed9df8f3bed61c7": [
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "284d97b2fca508df": [
-      "FAST",
-      "STABLE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "63b6efd8409c9816": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "de31a96a87f57eee": [
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "137443bf710dace1": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "012a0ce605a61c23": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "fdace98504ef0a0b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "63b34330c600b53d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d678f44652ae054f": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "02afcf5160ac9928": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "fc943e5329fb2e1b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "2abe3ea1a26ec82c": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9f0db7edbf1a4ccc": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ac6eb55f099743ed": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3034d9c31bf3af74": [
-      "FAST",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "972408ff638c136b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3e517791e1b6e2d9": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d7f78cc0944f18a1": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "HYSTERIA2",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9c2c8052f3db7386": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f1e93edeec7c805c": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e2df8496e2a70caf": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "62fd4ba104f03ad0": [
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d864abe6fcd3f8ae": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "438a65a362da0ca0": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "1db4618f0242283f": [
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "01c837f9e365e021": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "a06e0d514b1c25cc": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f50f32f79407eccb": [
-      "GPT",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "cad834dcfebb01ef": [
-      "FAST",
+    "d7af85b9e1f64993": [
       "VMESS",
       "BLACK",
       "GLOBAL"
@@ -1483,16 +1947,7 @@
       "WHITE",
       "GLOBAL"
     ],
-    "1e39f97322d7d4f3": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "567e762fa77b5d00": [
+    "25b171c4ea0ddec8": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -1506,21 +1961,24 @@
       "BLACK",
       "GLOBAL"
     ],
-    "975e961eed4395bb": [
-      "STABLE",
-      "PREMIUM",
+    "9f0db7edbf1a4ccc": [
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "08f20ba2c5c79e4c": [
+    "16c3250ac560a291": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "168efd8971e27cd1": [
+    "e57d3e94d75bed15": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f384138f8b582fca": [
       "FAST",
       "STABLE",
       "EXCLUSIVE",
@@ -1529,8 +1987,102 @@
       "BLACK",
       "GLOBAL"
     ],
-    "8223cab786e343c4": [
+    "fdace98504ef0a0b": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
       "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "6dff1d202bfb11ff": [
+      "FAST",
+      "STABLE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "63b6efd8409c9816": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3fee6d99b6b5a1ee": [
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "HYSTERIA2",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "d0a728ae39339f5d": [
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "d678f44652ae054f": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "04ca2ec69dcd39fe": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "1db4618f0242283f": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
@@ -1548,93 +2100,10 @@
       "BLACK",
       "GLOBAL"
     ],
-    "c8036e4f6b8dc7f6": [
-      "FAST",
+    "fc35d5401983b3b0": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
-      "WHITE",
-      "GLOBAL"
-    ],
-    "9fa6ec928a2a077d": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "011a3bb4c1b78443": [
-      "FAST",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d25f0821c6c3ee79": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "4e8d4122d9fecf6b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3745a5f460735767": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3bcd0c2e13e0572d": [
-      "FAST",
-      "STABLE",
-      "GPT",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "4eb66bc88c33c5ee": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "a980365e23de74f4": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
       "BLACK",
       "GLOBAL"
     ],
@@ -1645,213 +2114,34 @@
       "BLACK",
       "GLOBAL"
     ],
-    "ac3bda3078e68515": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
+    "642a37cc52215729": [
+      "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "3df167dd4dc77c04": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6fae0e312fdb54b3": [
+    "9c2c8052f3db7386": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "4d63a9d73989d9f3": [
+    "339263262e271361": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "e4ae2c7b0ef43ac5": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c0a25cade9fe584b": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
+    "ee6a95723c347376": [
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "6128c53eaab01b25": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6b5f09e3ccf349fd": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "1405b107d0bdfad6": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "605533293ee16643": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ea0679e761488cc2": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "76f765a6b137175f": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "86acfe20209078db": [
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "58ea8b6182ad2efb": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e43ec3f9ea3ec5da": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
+    "c576a18db7db0fd8": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "7bac551ffa66f1b8": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "781e4bc00fd32cd7": [
-      "GPT",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "25b171c4ea0ddec8": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3085ec42e87c56da": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "a0c78d7cf1b64b9a": [
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
       "BLACK",
       "GLOBAL"
     ],
@@ -1869,72 +2159,47 @@
       "BLACK",
       "GLOBAL"
     ],
-    "48c4b41c4e1f917e": [
+    "08f20ba2c5c79e4c": [
+      "TOP30",
+      "FAST",
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "a68d6788e7fd4808": [
+    "363e19f7e51898b9": [
       "EXCLUSIVE",
       "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
+      "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "87ffe61cd645ba9e": [
+    "3a4d989f4eaf5a5a": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "74cd3e94da831abd": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "01791d89967915e4": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "a8584a4fc7c02a9f": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "WHITE",
-      "GLOBAL"
-    ],
-    "98998f00c5451d78": [
+    "63b34330c600b53d": [
+      "TOP30",
+      "FAST",
       "STABLE",
       "PREMIUM",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "d864abe6fcd3f8ae": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "9e0e6e7ab6b7de2f": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "577230d8ad2afcd1": [
+    "27bb4e188d423dd3": [
       "TOP20",
       "TOP30",
       "FAST",
@@ -1942,199 +2207,25 @@
       "BLACK",
       "GLOBAL"
     ],
-    "1f31a91aa7c3a713": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "2783eef67985635f": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3893181ef5671a75": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "521966ce6b76abc6": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d4bcb4510a5808d6": [
-      "TOP30",
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "734bb9f9d5ada3a5": [
+    "4eb66bc88c33c5ee": [
       "FAST",
       "STABLE",
+      "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "a8a8b9ac954d4557": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "158f89a3e81aa971": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c2916e1b7dc9335c": [
-      "STABLE",
-      "PREMIUM",
+    "d33defd717acbb08": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "249b66f9d35ab57f": [
+    "01c837f9e365e021": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "705c0c502035000c": [
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f48e835e09cc014d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "04ca2ec69dcd39fe": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "70dfc6322dc8ee37": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "0575a911cb3ac2e2": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e8e4a292415bc7ef": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "371c4345dd5e26e3": [
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "33e36524c065642a": [
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3bf557929af950d2": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "361f3018e82fabb2": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "dcadaee67f097290": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "WHITE",
-      "GLOBAL"
-    ],
-    "cb095f5e73f01a89": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
       "BLACK",
       "GLOBAL"
     ],
@@ -2144,35 +2235,51 @@
       "BLACK",
       "GLOBAL"
     ],
-    "a7acfc844c27d0fc": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "eb7a00e7f1bd18ff": [
-      "FAST",
+    "06c1b96698245629": [
       "EXCLUSIVE",
       "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "2fb425b2c3172bfb": [
-      "STABLE",
+    "dea5fb57ccf8f80e": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a0c78d7cf1b64b9a": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "de3bb7401fb936fd": [
+    "48f20f98e8b68394": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
       "FAST",
       "STABLE",
-      "PREMIUM",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "5df05bfd0a64bf45": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3d79d93561112bba": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e32e610453081222": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -2186,28 +2293,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "339263262e271361": [
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e1c4ddaaaaec47e9": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "15410c9ea9d36592": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "66c46747467e633b": [
-      "TOP10",
+    "d0f3b03f2a6fb2b0": [
       "TOP20",
       "TOP30",
       "FAST",
@@ -2215,51 +2301,68 @@
       "BLACK",
       "GLOBAL"
     ],
-    "1184871e4193df2e": [
+    "c5f5b2042db2bcc4": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9fa78a834c46c5da": [
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "6ce00c057c9e42e1": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3e517791e1b6e2d9": [
+      "FAST",
       "STABLE",
-      "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
       "GEMINI",
       "YOUTUBE",
       "TELEGRAM",
-      "TROJAN",
+      "VLESS",
       "IOS",
       "ANDROID",
       "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
-    "66d1da206ba690f8": [
+    "d716747512c8dc80": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2783eef67985635f": [
       "FAST",
       "STABLE",
       "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "3262187a17951888": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "44d59107529ed4b5": [
-      "EXCLUSIVE",
-      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
       "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
-    "01f7149711fd2737": [
-      "FAST",
-      "STABLE",
+    "13ff92bd793d164b": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -2273,12 +2376,8 @@
       "BLACK",
       "GLOBAL"
     ],
-    "e548dd5651e14a45": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "b1b7e140e32603b5": [
+    "ac3bda3078e68515": [
+      "FAST",
       "STABLE",
       "EXCLUSIVE",
       "AI_READY",
@@ -2286,8 +2385,30 @@
       "BLACK",
       "GLOBAL"
     ],
-    "692f93dd34d49030": [
+    "62fd4ba104f03ad0": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b61f2f8d85881956": [
+      "FAST",
       "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9ed9df8f3bed61c7": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "7546c50a727dc036": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -2299,6 +2420,55 @@
       "ANDROID",
       "CANDIDATES",
       "BLACK",
+      "GLOBAL"
+    ],
+    "6c798fe12907a07d": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "81711f4e5eca67ca": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3eae7a4f45462a7f": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2de8446d04e5f20e": [
+      "STABLE",
+      "PREMIUM",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "d16807e21527abf0": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f0ec3fc25554aba3": [
+      "STABLE",
+      "PREMIUM",
+      "VLESS",
+      "WHITE",
       "GLOBAL"
     ],
     "3d3364fd4ed16237": [
@@ -2318,26 +2488,272 @@
       "BLACK",
       "GLOBAL"
     ],
-    "3eae7a4f45462a7f": [
+    "c6055b21e0beff4c": [
+      "EXCLUSIVE",
+      "AI_READY",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "151036cd10805a7a": [
+    "79319f9488cc4fae": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "dcadaee67f097290": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "d958d1fcb0f45264": [
+      "VLESS",
+      "WHITE",
+      "GLOBAL"
+    ],
+    "6306eaa461b4d6fd": [
+      "TOP30",
+      "FAST",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3034d9c31bf3af74": [
+      "FAST",
+      "STABLE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "760fadf97e23485b": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "b6f13ae3c8dd2efa": [
+      "TOP10",
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "0575a911cb3ac2e2": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "168efd8971e27cd1": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "9a16e1b2a6f7da89": [
+    "e43ec3f9ea3ec5da": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a9c6f852486ab60a": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "2c2abe3fe22ed405": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ea60d43b31c8e3a0": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "02afcf5160ac9928": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "e4ae2c7b0ef43ac5": [
       "FAST",
       "STABLE",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "fc35d5401983b3b0": [
+    "6b5f09e3ccf349fd": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "0afe5c7aacc77382": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "4a575a5a93ff7005": [
+      "STABLE",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "faf8392fec66ed9d": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f6ef7bb6f91f5544": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "95d8c12d8b367d11": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "773eaa507a9a014f": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "de3bb7401fb936fd": [
+      "FAST",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "0c2c9a59f61d7462": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "06c403a99d14ceee": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "9fa6ec928a2a077d": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "361f3018e82fabb2": [
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "4e5839fcbc5a2159": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a70ee7b8de64fcb5": [
+      "FAST",
+      "STABLE",
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
@@ -2351,371 +2767,16 @@
       "BLACK",
       "GLOBAL"
     ],
-    "533960ebda77907d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d716747512c8dc80": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "0c2c9a59f61d7462": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6c798fe12907a07d": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "eb8844d916a90aa9": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c1f537582738e9a5": [
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c62861f4ffa22a98": [
-      "TOP30",
-      "FAST",
+    "6f46483942e647e8": [
       "STABLE",
       "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "4028cddfe796a99c": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ea60d43b31c8e3a0": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "fefa9e58e273579a": [
-      "EXCLUSIVE",
-      "AI_READY",
       "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "56f34642aae3f5ae": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "13ff92bd793d164b": [
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9e3f610b9bf8272a": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "27b4c25af4f4e0f6": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c6055b21e0beff4c": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ef5ee73a507e2488": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "b7622c28a03a1eeb": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f1306ef1b8b9103e": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "76f6f822225c1463": [
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f0151e1eb7a9dd07": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "40b5d5f87902d422": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "afb9a73c6470a2e5": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "076df9f94cc99516": [
-      "STABLE",
-      "PREMIUM",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c5f5b2042db2bcc4": [
-      "FAST",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "45a10b238a9f8e99": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e32e610453081222": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "f3d9e311046298bb": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "WHITE",
-      "GLOBAL"
-    ],
-    "8a3fb10ac3516690": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "99b7532fcc2aed93": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "a661dc79714cf962": [
-      "STABLE",
-      "PREMIUM",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "43b5db49b2d9f597": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "2de8446d04e5f20e": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "WHITE",
-      "GLOBAL"
-    ],
-    "7d0e6fd4ce56dccf": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "18d42713eaa9eda6": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c028310595cb3973": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9fa78a834c46c5da": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "4a575a5a93ff7005": [
-      "STABLE",
-      "PREMIUM",
-      "GPT",
-      "YOUTUBE",
-      "TELEGRAM",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
     "98f3b8078eb2b5b6": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "7a8a4373c64bb4d8": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ea50e76caffd6cba": [
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "6ce00c057c9e42e1": [
       "FAST",
       "STABLE",
       "EXCLUSIVE",
@@ -2724,28 +2785,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "3d79d93561112bba": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "fb9b5587aca2438b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d7af85b9e1f64993": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "c9562dd8278b9128": [
+    "4e8d4122d9fecf6b": [
       "FAST",
       "STABLE",
       "EXCLUSIVE",
@@ -2761,7 +2801,10 @@
       "BLACK",
       "GLOBAL"
     ],
-    "dd8a5c5264a39518": [
+    "7d0e6fd4ce56dccf": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
       "GEMINI",
       "YOUTUBE",
       "TELEGRAM",
@@ -2772,12 +2815,76 @@
       "BLACK",
       "GLOBAL"
     ],
-    "ee6a95723c347376": [
+    "438a65a362da0ca0": [
+      "EXCLUSIVE",
+      "AI_READY",
       "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "a68d6788e7fd4808": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
     "88f78a79cbfc6f6e": [
+      "FAST",
+      "STABLE",
+      "PREMIUM",
+      "GEMINI",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "3745a5f460735767": [
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "605533293ee16643": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "f98279678262df5e": [
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "158f89a3e81aa971": [
+      "TOP20",
+      "TOP30",
+      "FAST",
+      "STABLE",
+      "EXCLUSIVE",
+      "AI_READY",
+      "VMESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "76f765a6b137175f": [
+      "FAST",
       "STABLE",
       "EXCLUSIVE",
       "AI_READY",
@@ -2789,18 +2896,6 @@
       "IOS",
       "ANDROID",
       "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "7e4f92294747b91d": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
       "BLACK",
       "GLOBAL"
     ],
@@ -2818,91 +2913,54 @@
       "BLACK",
       "GLOBAL"
     ],
-    "a4cc3e0d51eafd75": [
+    "5c02cbcbc51fce73": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "VLESS",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "ec7679ea783cf4a6": [
       "FAST",
+      "STABLE",
+      "PREMIUM",
       "EXCLUSIVE",
       "AI_READY",
-      "VMESS",
+      "GPT",
+      "GEMINI",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
-    "63b14144026459d8": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "5cbfd01fb1868077": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "b806ae24e7426c7f": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
+    "d25f0821c6c3ee79": [
       "FAST",
-      "VMESS",
+      "STABLE",
+      "PREMIUM",
+      "GPT",
+      "YOUTUBE",
+      "TELEGRAM",
+      "VLESS",
+      "IOS",
+      "ANDROID",
+      "CANDIDATES",
       "BLACK",
       "GLOBAL"
     ],
     "b11432244e9f6e7f": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "d1cd9929d19ce49a": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9d10b91914746dd7": [
+      "TOP30",
       "FAST",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "ac224ff1c8be1cdf": [
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "e57d3e94d75bed15": [
+      "STABLE",
+      "PREMIUM",
       "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "5b9303b32f2fa806": [
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "9f6be168724c22c0": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "b007f44061b01b3f": [
+    "012a0ce605a61c23": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -2916,25 +2974,14 @@
       "BLACK",
       "GLOBAL"
     ],
-    "d61cfe3b7b65da31": [
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "63b6a9d031f2ee79": [
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
+    "fb9b5587aca2438b": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "d0a728ae39339f5d": [
+    "f48e835e09cc014d": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -2948,32 +2995,7 @@
       "BLACK",
       "GLOBAL"
     ],
-    "ed3cad2251a2fde9": [
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "80fee2a5f7f50444": [
-      "AI_READY",
-      "GPT",
-      "GEMINI",
-      "YOUTUBE",
-      "VLESS",
-      "IOS",
-      "ANDROID",
-      "CANDIDATES",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "760fadf97e23485b": [
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
+    "01f7149711fd2737": [
       "EXCLUSIVE",
       "AI_READY",
       "GPT",
@@ -2987,72 +3009,21 @@
       "BLACK",
       "GLOBAL"
     ],
-    "3a4d989f4eaf5a5a": [
-      "FAST",
-      "STABLE",
+    "15410c9ea9d36592": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "3baff94191632733": [
-      "FAST",
-      "STABLE",
+    "4028cddfe796a99c": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "8b550c29656a710b": [
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "adf92e77e3dffceb": [
-      "FAST",
-      "STABLE",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "27bb4e188d423dd3": [
-      "TOP10",
-      "TOP20",
-      "TOP30",
-      "FAST",
-      "STABLE",
-      "PREMIUM",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "330e144ef68ea118": [
-      "AI_READY",
-      "VLESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "be1e0f53343bd604": [
-      "TOP30",
-      "FAST",
-      "EXCLUSIVE",
-      "AI_READY",
-      "VMESS",
-      "BLACK",
-      "GLOBAL"
-    ],
-    "0afe5c7aacc77382": [
-      "STABLE",
-      "PREMIUM",
+    "1ea46c105329dd66": [
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
@@ -3060,22 +3031,22 @@
       "GLOBAL"
     ],
     "b3422ff2a35a74e1": [
-      "STABLE",
       "EXCLUSIVE",
       "AI_READY",
       "VLESS",
       "BLACK",
       "GLOBAL"
     ],
-    "c8b862d9a2d7700b": [
-      "EXCLUSIVE",
-      "AI_READY",
-      "VLESS",
+    "f16745bf8ab452b8": [
+      "VMESS",
       "BLACK",
       "GLOBAL"
     ],
-    "579f36931dbf9345": [
-      "STABLE",
+    "533960ebda77907d": [
+      "EXCLUSIVE",
+      "AI_READY",
+      "GPT",
+      "GEMINI",
       "YOUTUBE",
       "TELEGRAM",
       "VLESS",
@@ -3085,14 +3056,18 @@
       "BLACK",
       "GLOBAL"
     ],
-    "afb6f210bb98794e": [
-      "STABLE",
-      "YOUTUBE",
+    "dd8a5c5264a39518": [
+      "GPT",
       "TELEGRAM",
       "VLESS",
       "IOS",
       "ANDROID",
       "CANDIDATES",
+      "BLACK",
+      "GLOBAL"
+    ],
+    "1e39f97322d7d4f3": [
+      "VMESS",
       "BLACK",
       "GLOBAL"
     ]
@@ -3103,7 +3078,7 @@
   },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscriptions are served from the public GitHub Raw repository. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
-  "exclusive_count": 201,
+  "exclusive_count": 191,
   "personal_generation": {
     "status": "READY",
     "personal_count": 20,
