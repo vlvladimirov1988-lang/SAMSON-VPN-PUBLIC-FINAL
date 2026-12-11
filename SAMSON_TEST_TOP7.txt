@@ -1,0 +1,11 @@
+# SAMSON GLOBAL TEST SET
+# 7 profiles confirmed WORKING in the latest repository test report
+# Selection: fastest/stable available per protocol; only one TROJAN is currently confirmed WORKING
+# Names: Russian flag + ASCII label
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@qqqqqqq.33-02.kdns.fr:443?security=tls&type=httpupgrade&path=%2FWszDPCAg5aSGUcUART0iRzqa&host=qqqqqqq.33-02.kdns.fr&packetEncoding=none&alpn=http%2F1.1&sni=qqqqqqq.33-02.kdns.fr&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20SAMSON%20TEST%20VLESS%20001
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.117:25360?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k&sid=4a32765e4de4cfc9&sni=bd09cbr.nl10.hopnode.icu#%F0%9F%87%B7%F0%9F%87%BA%20SAMSON%20TEST%20VLESS%20002
+vmess://eyJ2IjoiMiIsInBzIjoi8J+Ht/Cfh7ogU0FNU09OIFRFU1QgVk1FU1MgMDAxIiwiYWRkIjoiMTY5LjE5Ny4xNDEuMTU5IiwicG9ydCI6IjQ0MyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsInBhdGgiOiIvbGlua3Z3cyIsInRscyI6InRscyIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInBjcyI6IiIsInZjbiI6IiIsImVjaCI6IiIsInBxdiI6IiJ9
+vmess://eyJhZGQiOiIyMDQuMjguMTI4Ljg1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyMjc0RkUiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbGlua3Z3cyIsInBvcnQiOiI0NDMiLCJwcyI6IvCfh7fwn4e6IFNBTVNPTiBURVNUIFZNRVNTIDAwMiIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#%F0%9F%87%B7%F0%9F%87%BA%20SAMSON%20TEST%20HYSTERIA2%20001
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%B7%F0%9F%87%BA%20SAMSON%20TEST%20HYSTERIA2%20002
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%B7%F0%9F%87%BA%20SAMSON%20TEST%20TROJAN%20001
