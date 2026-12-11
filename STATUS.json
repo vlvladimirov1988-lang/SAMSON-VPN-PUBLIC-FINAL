@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T17:01:23.354920+00:00",
+  "built_utc": "2026-12-11T17:02:20.502802+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -23,8 +23,8 @@
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
-  "measured_working_count": 0,
-  "measured_working_profile_count": 0,
+  "measured_working_count": 111,
+  "measured_working_profile_count": 246,
   "latency_ranked_host_count": 111,
   "stability_ranked_host_count": 111,
   "exclusive_working_digest_count": 0,
