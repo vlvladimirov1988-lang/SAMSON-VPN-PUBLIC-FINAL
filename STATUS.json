@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T17:34:01.307233+00:00",
+  "built_utc": "2026-12-11T17:49:58.103651+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -13,21 +13,21 @@
   "test_results_fresh": true,
   "service_test_fresh": true,
   "service_counts": {
-    "GPT": 199,
-    "GEM": 174,
-    "YT": 205,
+    "GPT": 235,
+    "GEM": 194,
+    "YT": 236,
     "TG": 0,
-    "EXCLUSIVE": 0,
-    "AI_READY": 158
+    "AI_READY": 184,
+    "EXCLUSIVE": 0
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
-  "measured_working_count": 255,
-  "measured_working_profile_count": 255,
-  "latency_ranked_host_count": 114,
-  "stability_ranked_host_count": 114,
+  "measured_working_count": 0,
+  "measured_working_profile_count": 0,
+  "latency_ranked_host_count": 116,
+  "stability_ranked_host_count": 116,
   "exclusive_working_digest_count": 0,
-  "ai_ready_count": 158,
+  "ai_ready_count": 184,
   "exclusive_requires_all_four_http_services": true,
   "source_freshness": {
     "schema_version": 1,
@@ -122,13 +122,6 @@
       "status": "READY",
       "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
     },
-    "FAMILY": {
-      "file": "SAMSON_FAMILY.txt",
-      "count": 72,
-      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
-      "status": "READY",
-      "description": "Только профили с подтверждённой передачей трафика и минимум 3 из 4 успешных проверок GPT, Gemini, YouTube, Telegram"
-    },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",
       "count": 0,
@@ -138,7 +131,7 @@
     },
     "AI_READY": {
       "file": "SAMSON_AI_READY.txt",
-      "count": 158,
+      "count": 184,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
       "status": "READY",
       "description": "Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
@@ -166,21 +159,21 @@
     },
     "GPT": {
       "file": "SAMSON_GPT.txt",
-      "count": 51,
+      "count": 60,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой ChatGPT"
     },
     "GEMINI": {
       "file": "SAMSON_GEMINI.txt",
-      "count": 51,
+      "count": 55,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой Gemini"
     },
     "YOUTUBE": {
       "file": "SAMSON_YOUTUBE.txt",
-      "count": 54,
+      "count": 64,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt",
       "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой YouTube"
@@ -190,7 +183,7 @@
       "count": 0,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TELEGRAM.txt",
       "status": "EMPTY_SOURCE",
-      "description": "Узлы с успешной HTTP-проверкой Telegram и подтверждённой передачей трафика"
+      "description": "Узлы с успешной HTTP-проверкой Telegram"
     },
     "VLESS": {
       "file": "SAMSON_VLESS.txt",
@@ -278,7 +271,7 @@
     },
     "TEST": {
       "file": "SAMSON_TEST.txt",
-      "count": 155,
+      "count": 151,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt",
       "status": "READY",
       "description": "Технически импортируемые кандидаты без успешного общего теста; не означает неисправность"
@@ -296,38 +289,5 @@
   },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscription files are public GitHub RAW URLs and are not protected by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP and throughput are never guessed.",
-  "exclusive_count": 0,
-  "family_count": 72,
-  "service_failure_reasons": {
-    "GPT": {
-      "ConnectionError": 497,
-      "ReadTimeout": 65,
-      "HTTP_200_FINAL_chatgpt.com": 30,
-      "SSLError": 95,
-      "ConnectTimeout": 57
-    },
-    "GEM": {
-      "ConnectionError": 504,
-      "ReadTimeout": 92,
-      "SSLError": 88,
-      "ConnectTimeout": 57,
-      "HTTP_200_FINAL_gemini.google.com": 21,
-      "HTTP_429_FINAL_www.google.com": 10,
-      "HTTP_403_FINAL_gemini.google.com": 20
-    },
-    "YT": {
-      "ConnectionError": 503,
-      "SSLError": 83,
-      "ConnectTimeout": 57,
-      "ReadTimeout": 59,
-      "HTTP_204_FINAL_www.youtube.com": 22
-    },
-    "TG": {
-      "HTTP_200_FINAL_core.telegram.org": 423,
-      "ConnectionError": 508,
-      "SSLError": 93,
-      "ConnectTimeout": 58,
-      "ReadTimeout": 80
-    }
-  }
+  "exclusive_count": 0
 }
