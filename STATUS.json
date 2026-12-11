@@ -1,8 +1,8 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "branding_version": "1.0.0",
+  "branding_version": "1.0.1",
   "branding_policy": "🇷🇺 is the fixed SAMSON brand mark; no foreign country flags; status badges derive only from category and measured evidence.",
-  "built_utc": "2026-12-11T17:57:31.961684+00:00",
+  "built_utc": "2026-12-11T18:08:46.497983+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -15,17 +15,18 @@
   "test_results_fresh": true,
   "service_test_fresh": true,
   "service_counts": {
-    "GPT": 235,
-    "GEM": 194,
-    "YT": 236,
+    "GPT": 214,
+    "GEM": 179,
+    "YT": 210,
     "TG": 0,
+    "EXCLUSIVE": 0,
     "AI_READY": 184,
-    "EXCLUSIVE": 0
+    "FAMILY": 159
   },
   "service_test_samples_per_target": 2,
   "candidate_count": 215,
-  "measured_working_count": 0,
-  "measured_working_profile_count": 0,
+  "measured_working_count": 242,
+  "measured_working_profile_count": 242,
   "latency_ranked_host_count": 116,
   "stability_ranked_host_count": 116,
   "exclusive_working_digest_count": 0,
@@ -124,6 +125,14 @@
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt",
       "status": "READY",
       "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
+    },
+    "FAMILY": {
+      "file": "SAMSON_FAMILY.txt",
+      "display_name": "🇷🇺 👨‍👩‍👦 SAMSON | FAMILY",
+      "count": 159,
+      "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt",
+      "status": "READY",
+      "description": "Только узлы с подтверждённой передачей трафика и минимум 3 из 4 успешных проверок GPT, Gemini, YouTube, Telegram"
     },
     "EXCLUSIVE": {
       "file": "SAMSON_EXCLUSIVE.txt",
@@ -314,5 +323,12 @@
   },
   "delivery_access": "PUBLIC_GITHUB_RAW",
   "note": "Subscription files are public GitHub RAW URLs and are not protected by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP and throughput are never guessed.",
-  "exclusive_count": 0
+  "exclusive_count": 0,
+  "family_count": 159,
+  "personal_generation": {
+    "status": "READY",
+    "personal_count": 20,
+    "backup_count": 20,
+    "public_publication": false
+  }
 }

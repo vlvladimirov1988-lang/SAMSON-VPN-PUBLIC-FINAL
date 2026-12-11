@@ -10,6 +10,12 @@
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
+## 🇷🇺 👨‍👩‍👦 SAMSON | FAMILY
+- Назначение: Только узлы с подтверждённой передачей трафика и минимум 3 из 4 успешных проверок GPT, Gemini, YouTube, Telegram
+- Конфигураций: 159
+- Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
+- QR: QR/SAMSON_FAMILY.png
+
 ## 🇷🇺 💎 SAMSON | EXCLUSIVE
 - Назначение: Только узлы с успешными HTTP-проверками ChatGPT, Gemini, YouTube и Telegram; сортировка по задержке, URI без дублей
 - Конфигураций: 0
