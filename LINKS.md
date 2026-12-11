@@ -42,7 +42,7 @@
 
 ## 🇷🇺 👨‍👩‍👦 SAMSON | FAMILY
 - Назначение: Единая семейная подписка: текущие WORKING-профили всех поддерживаемых категорий репозитория, категории чередуются; каждый URI публикуется один раз с названием своей категории
-- Конфигураций: 261
+- Конфигураций: 260
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_FAMILY.txt
 - QR: QR/SAMSON_FAMILY.png
 
