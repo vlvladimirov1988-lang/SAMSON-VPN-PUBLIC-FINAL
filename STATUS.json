@@ -1,6 +1,6 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
-  "built_utc": "2026-12-11T16:09:14.746632+00:00",
+  "built_utc": "2026-12-11T16:44:16.442806+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -11,19 +11,23 @@
   "candidate_analysis_fresh": true,
   "network_test_reports_fresh": true,
   "test_results_fresh": true,
-  "service_test_fresh": false,
+  "service_test_fresh": true,
   "service_counts": {
-    "EXCLUSIVE": 0,
-    "AI_READY": 0
+    "GPT": 227,
+    "GEM": 182,
+    "YT": 234,
+    "TG": 0,
+    "AI_READY": 166,
+    "EXCLUSIVE": 0
   },
-  "service_test_samples_per_target": 0,
+  "service_test_samples_per_target": 2,
   "candidate_count": 215,
   "measured_working_count": 0,
   "measured_working_profile_count": 0,
-  "latency_ranked_host_count": 143,
-  "stability_ranked_host_count": 143,
+  "latency_ranked_host_count": 111,
+  "stability_ranked_host_count": 111,
   "exclusive_working_digest_count": 0,
-  "ai_ready_count": 0,
+  "ai_ready_count": 166,
   "exclusive_requires_all_four_http_services": true,
   "source_freshness": {
     "schema_version": 1,
@@ -113,7 +117,7 @@
   "subscriptions": {
     "GLOBAL": {
       "file": "SAMSON_GLOBAL.txt",
-      "count": 605,
+      "count": 599,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt",
       "status": "READY",
       "description": "Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена"
@@ -127,9 +131,9 @@
     },
     "AI_READY": {
       "file": "SAMSON_AI_READY.txt",
-      "count": 0,
+      "count": 166,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini"
     },
     "CANDIDATES": {
@@ -155,23 +159,23 @@
     },
     "GPT": {
       "file": "SAMSON_GPT.txt",
-      "count": 0,
+      "count": 53,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой ChatGPT"
     },
     "GEMINI": {
       "file": "SAMSON_GEMINI.txt",
-      "count": 0,
+      "count": 48,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой Gemini"
     },
     "YOUTUBE": {
       "file": "SAMSON_YOUTUBE.txt",
-      "count": 0,
+      "count": 56,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Узлы с успешной HTTP-проверкой YouTube"
     },
     "TELEGRAM": {
@@ -267,7 +271,7 @@
     },
     "TEST": {
       "file": "SAMSON_TEST.txt",
-      "count": 120,
+      "count": 153,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt",
       "status": "READY",
       "description": "Технически импортируемые кандидаты без успешного общего теста; не означает неисправность"
@@ -283,7 +287,7 @@
       "note": "WHITE/BLACK label follows source list semantics; CIDR/SNI rules are not proxy profiles."
     }
   },
-  "delivery_access": "PUBLIC_GITHUB_RAW",
-  "note": "Subscription files are public GitHub RAW URLs and are not protected by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP and throughput are never guessed.",
+  "delivery_access": "CLOUDFLARE_R2_WORKER",
+  "note": "Subscriptions are delivered through the authenticated Cloudflare Worker backed by a private R2 bucket. Unmeasured parameters remain unknown; country, region, ISP, throughput and service access are never guessed.",
   "exclusive_count": 0
 }

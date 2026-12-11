@@ -1,10 +1,10 @@
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443/?sni=fi3.nihaoschool.space#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-2026-12-11
-hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443/?sni=fenko.roytg.com#[NO-SERVICE] PING-NA %F0%9F%87%AB%F0%9F%87%AE Finland%2C Helsinki | [BL]
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443#[NO-SERVICE] 442ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Central | [BL]
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com#[NO-SERVICE] PING-NA %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Central | [BL]
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@20e650cf-tpsyo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443/?sni=20e650cf-tpsyo0-tpv2b9-1o8ak.hk3.hyhuawei.com&insecure=1#[NO-SERVICE] 437ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Central | [BL]
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443#[NO-SERVICE] PING-NA %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Central | [BL]
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com#[NO-SERVICE] 438ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Central | [BL]
-hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#[NO-SERVICE] 680ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Ho Man Tin | [BL]
-hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#[NO-SERVICE] 145ms %F0%9F%87%BA%F0%9F%87%B8 United States%2C San Jose | %F0%9F%8C%90 | [BL]
-hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#[NO-SERVICE] 426ms %F0%9F%87%AA%F0%9F%87%AA Estonia [%2ACIDR] VK
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443/?sni=fi3.nihaoschool.space#[GPT|GEM|YT] 346ms %F0%9F%87%AB%F0%9F%87%AE Finland%2C Helsinki | [BL]
+hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443/?sni=fenko.roytg.com#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@20e650cf-tpsyo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443/?sni=20e650cf-tpsyo0-tpv2b9-1o8ak.hk3.hyhuawei.com&insecure=1#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com#SAMSON_HYSTERIA2-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#[GPT|GEM|YT] 327ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Ho Man Tin | [BL]
+hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#[GPT|GEM|YT] 150ms %F0%9F%87%BA%F0%9F%87%B8 United States%2C San Jose | %F0%9F%8C%90 | [BL]
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#[GPT|YT] 269ms %F0%9F%87%AA%F0%9F%87%AA Estonia [%2ACIDR] VK

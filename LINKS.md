@@ -1,12 +1,12 @@
 # SAMSON_GLOBAL_PUBLIC — ссылки подписок
 
-Подписки опубликованы по публичным GitHub RAW-ссылкам; файлы доступны всем по ссылке.
+Подписки выдаются через защищённый Cloudflare Worker; хранилище R2 остаётся приватным.
 Не публикуйте конфигурации с действующими учётными данными.
 Свежесть источников: 8/8 обновлены в последнем цикле; детали — SOURCE_STATUS.json.
 
 ## GLOBAL
 - Назначение: Полная база всех уникальных URI-конфигураций; техническая пригодность отдельно помечена
-- Конфигураций: 605
+- Конфигураций: 599
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GLOBAL.txt
 - QR: QR/SAMSON_GLOBAL.png
 
@@ -18,7 +18,7 @@
 
 ## AI_READY
 - Назначение: Узлы с успешными повторными HTTP-проверками ChatGPT и Gemini
-- Конфигураций: 0
+- Конфигураций: 166
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_AI_READY.txt
 - QR: QR/SAMSON_AI_READY.png
 
@@ -42,19 +42,19 @@
 
 ## GPT
 - Назначение: Узлы с успешной HTTP-проверкой ChatGPT
-- Конфигураций: 0
+- Конфигураций: 53
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GPT.txt
 - QR: QR/SAMSON_GPT.png
 
 ## GEMINI
 - Назначение: Узлы с успешной HTTP-проверкой Gemini
-- Конфигураций: 0
+- Конфигураций: 48
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_GEMINI.txt
 - QR: QR/SAMSON_GEMINI.png
 
 ## YOUTUBE
 - Назначение: Узлы с успешной HTTP-проверкой YouTube
-- Конфигураций: 0
+- Конфигураций: 56
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_YOUTUBE.txt
 - QR: QR/SAMSON_YOUTUBE.png
 
@@ -138,7 +138,7 @@
 
 ## TEST
 - Назначение: Технически импортируемые кандидаты без успешного общего теста; не означает неисправность
-- Конфигураций: 120
+- Конфигураций: 153
 - Подписка: https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TEST.txt
 - QR: QR/SAMSON_TEST.png
 
