@@ -1,4 +1,4 @@
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#[GPT|GEM|YT] 478ms %F0%9F%87%AD%F0%9F%87%B0 Hong Kong%2C Hong Kong | [BL]
-trojan://UX82473651@91.199.84.180:443?security=tls&sni=still-goose.otter826.click#SAMSON_TROJAN-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
-trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#SAMSON_TROJAN-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
-trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=/&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#SAMSON_TROJAN-TEMPORARY-ERROR-PING-UNMEASURED-SAMPLES-UNKNOWN-UNKNOWN
+trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#SAMSON | TROJAN | TROJAN | 478 ms | GPT+GEM+YT | 185.14.47.138
+trojan://UX82473651@91.199.84.180:443?security=tls&sni=still-goose.otter826.click#SAMSON | TROJAN | TROJAN | PING N%2FA | TEMPORARY-ERROR | 91.199.84.180
+trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#SAMSON | TROJAN | TROJAN | PING N%2FA | TEMPORARY-ERROR | 203.74.127.194
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=/&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#SAMSON | TROJAN | TROJAN | PING N%2FA | TEMPORARY-ERROR | 190.93.246.83
