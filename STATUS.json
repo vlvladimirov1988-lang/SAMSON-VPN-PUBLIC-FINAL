@@ -1,7 +1,7 @@
 {
   "project": "SAMSON_GLOBAL_PUBLIC",
   "branding_version": "1.0.2",
-  "built_utc": "2026-12-11T20:17:36.271129+00:00",
+  "built_utc": "2026-12-11T20:18:24.882533+00:00",
   "selection_policy": "GLOBAL retains every unique URI; CANDIDATES require sing-box PASS or Xray-core PASS for XHTTP; WORKING/DEAD never gates inclusion",
   "ranking_methods": {
     "FAST": "median latency then jitter; one best profile per host",
@@ -224,21 +224,21 @@
     },
     "VLESS": {
       "file": "SAMSON_VLESS.txt",
-      "count": 201,
+      "count": 409,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VLESS.txt",
       "status": "READY",
       "description": "Только VLESS URI; поддержка зависит от клиента и параметров транспорта"
     },
     "VMESS": {
       "file": "SAMSON_VMESS.txt",
-      "count": 0,
+      "count": 155,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_VMESS.txt",
-      "status": "EMPTY_SOURCE",
+      "status": "READY",
       "description": "Только VMess URI; поддержка зависит от клиента и параметров транспорта"
     },
     "TROJAN": {
       "file": "SAMSON_TROJAN.txt",
-      "count": 4,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_TROJAN.txt",
       "status": "READY",
       "description": "Только Trojan URI; поддержка зависит от клиента и параметров транспорта"
@@ -252,7 +252,7 @@
     },
     "HYSTERIA2": {
       "file": "SAMSON_HYSTERIA2.txt",
-      "count": 10,
+      "count": 36,
       "url": "https://raw.githubusercontent.com/vlvladimirov1988-lang/SAMSON-VPN-PUBLIC-FINAL/main/SAMSON_HYSTERIA2.txt",
       "status": "READY",
       "description": "Только Hysteria2 URI; требуется клиент с поддержкой Hysteria2"
