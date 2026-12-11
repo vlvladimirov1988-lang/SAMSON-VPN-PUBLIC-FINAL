@@ -1,0 +1,20 @@
+{
+  "project": "SAMSON_GLOBAL",
+  "built_utc": "2026-12-11T19:35:35.947086+00:00",
+  "source_snapshot_sha256": "fbcf104f79f3a1c236ebbc78f8ba4e3f8ec1225b18b982be1808a6fb89caaada",
+  "network_test_reports_fresh": true,
+  "service_test_fresh": true,
+  "working_test_digest_count": 261,
+  "published_unique_connection_count": 260,
+  "duplicate_connections_removed": 1,
+  "protocol_counts": {
+    "VLESS": 153,
+    "VMESS": 101,
+    "HYSTERIA2": 5,
+    "TROJAN": 1
+  },
+  "primary_subscription": "SAMSON_ONEOK.txt",
+  "backup_subscription": "SAMSON_ONEOK_BACKUP.txt",
+  "full_working_list": "SAMSON_WORKING_ALL.txt",
+  "private_personal_publication": false
+}
